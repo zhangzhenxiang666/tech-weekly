@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "column": "github",
+  "date": "2026-11-16",
+  "title": "GitHub 热门项目周报｜2026-11-16",
+  "summary": "原文精选 10 个项目，包含 6 个周榜项目与 4 个日榜补充项目，区分榜单快照、编辑判断、官方发布和实际使用风险。",
+  "coverage": "2026-11-09 00:00 至 2026-11-15 23:59（Asia/Shanghai）；期刊日期 2026-11-16。检索完成于 2026-11-16 08:26 CST。",
+  "provenance": "来自用户指定原始对话及持久文件的当期 HTML 周报，按字节保留。归档阶段核验文件日期、完整性、SHA-256，并检查静态脚本与外链；未重新逐条核验新闻事实，也未复现项目或模型评测。来源链接摘自原文。官方 Trending 直达页未能完整读取，未取得 11 月 16 日完整实时周榜。主排序来自 githubtrending.today 在 2026-11-15 06:57 UTC 保存的周榜快照，另参考 RepoCurrent 在同日 21:01 UTC 的快照；日榜补充来自 11 月 15 日存档。累计 Star、周增、日增均保留快照口径，不用日增外推周增，不构造趋势。站点导览不替代原文。",
+  "original": {
+    "path": "github-weekly-2026-11-16.html",
+    "sha256": "27d61086a5cd3e87e532d0e66226ed064d0ed17aee775485d3696e9a37621c19"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "meta/astryx",
+      "url": "https://github.com/meta/astryx"
+    },
+    {
+      "id": "source-2",
+      "title": "周榜快照",
+      "url": "https://githubtrending.today/weekly/"
+    },
+    {
+      "id": "source-3",
+      "title": "v0.7.14",
+      "url": "https://github.com/meta/astryx/releases/tag/v0.7.14"
+    },
+    {
+      "id": "source-4",
+      "title": "许可证",
+      "url": "https://github.com/meta/astryx/blob/main/LICENSE"
+    },
+    {
+      "id": "source-5",
+      "title": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator"
+    },
+    {
+      "id": "source-6",
+      "title": "日榜快照",
+      "url": "https://githubtrending.today/archive/2026-11-15/"
+    },
+    {
+      "id": "source-7",
+      "title": "v0.28.62",
+      "url": "https://github.com/backnotprop/plannotator/releases/tag/v0.28.62"
+    },
+    {
+      "id": "source-8",
+      "title": "README / 许可",
+      "url": "https://github.com/backnotprop/plannotator/blob/main/README.md"
+    },
+    {
+      "id": "source-9",
+      "title": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco"
+    },
+    {
+      "id": "source-10",
+      "title": "v4.0.1",
+      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.0.1"
+    },
+    {
+      "id": "source-11",
+      "title": "README",
+      "url": "https://github.com/google-deepmind/mujoco/blob/main/README.md"
+    },
+    {
+      "id": "source-12",
+      "title": "许可证",
+      "url": "https://github.com/google-deepmind/mujoco/blob/main/LICENSE"
+    },
+    {
+      "id": "source-13",
+      "title": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "id": "source-14",
+      "title": "v0.43.0",
+      "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.43.0"
+    },
+    {
+      "id": "source-15",
+      "title": "README",
+      "url": "https://github.com/vercel-labs/agent-browser/blob/main/README.md"
+    },
+    {
+      "id": "source-16",
+      "title": "许可证",
+      "url": "https://github.com/vercel-labs/agent-browser/blob/main/LICENSE"
+    },
+    {
+      "id": "source-17",
+      "title": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma"
+    },
+    {
+      "id": "source-18",
+      "title": "2.5.11",
+      "url": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.11"
+    },
+    {
+      "id": "source-19",
+      "title": "README",
+      "url": "https://github.com/louislam/uptime-kuma/blob/master/README.md"
+    },
+    {
+      "id": "source-20",
+      "title": "许可证",
+      "url": "https://github.com/louislam/uptime-kuma/blob/master/LICENSE"
+    },
+    {
+      "id": "source-21",
+      "title": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+    },
+    {
+      "id": "source-22",
+      "title": "README",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/README.md"
+    },
+    {
+      "id": "source-23",
+      "title": "许可证",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/LICENSE"
+    },
+    {
+      "id": "source-24",
+      "title": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "id": "source-25",
+      "title": "v0.16.2",
+      "url": "https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2"
+    },
+    {
+      "id": "source-26",
+      "title": "许可证",
+      "url": "https://github.com/sherlock-project/sherlock/blob/master/LICENSE"
+    },
+    {
+      "id": "source-27",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "id": "source-28",
+      "title": "README",
+      "url": "https://github.com/alibaba/open-code-review/blob/main/README.md"
+    },
+    {
+      "id": "source-29",
+      "title": "v1.13.3",
+      "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.13.3"
+    },
+    {
+      "id": "source-30",
+      "title": "许可证",
+      "url": "https://github.com/alibaba/open-code-review/blob/main/LICENSE"
+    },
+    {
+      "id": "source-31",
+      "title": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer"
+    },
+    {
+      "id": "source-32",
+      "title": "v1.4.0",
+      "url": "https://github.com/dream-num/univer/releases/tag/v1.4.0"
+    },
+    {
+      "id": "source-33",
+      "title": "许可证",
+      "url": "https://github.com/dream-num/univer/blob/dev/LICENSE"
+    },
+    {
+      "id": "source-34",
+      "title": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model"
+    },
+    {
+      "id": "source-35",
+      "title": "README",
+      "url": "https://github.com/google/elephant-goldfish-model/blob/main/README.md"
+    },
+    {
+      "id": "source-36",
+      "title": "v0.1.1",
+      "url": "https://github.com/google/elephant-goldfish-model/releases/tag/v0.1.1"
+    },
+    {
+      "id": "source-37",
+      "title": "许可证",
+      "url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE"
+    },
+    {
+      "id": "source-38",
+      "title": "RepoCurrent",
+      "url": "https://repocurrent.com/"
+    }
+  ]
+}

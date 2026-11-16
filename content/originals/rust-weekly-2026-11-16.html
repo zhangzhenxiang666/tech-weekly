@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#b85c2f">
+  <title>Rust 热点周报｜2026-11-16</title>
+  <style>
+    :root{--bg:#f6eee5;--paper:#fffaf5;--ink:#2e1c15;--muted:#745c4e;--rust:#9e4522;--copper:#b85c2f;--orange:#ed8a49;--line:#dfc8b5;--red:#a4312c;--green:#277457;--blue:#2e6c91;--violet:#6d50a0;--gold:#9d6a17;--shadow:0 16px 42px rgba(75,36,17,.12);--radius:22px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 7% 0,#f4c392 0,transparent 27%),linear-gradient(#f3dfcc,var(--bg) 32rem);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;line-height:1.7}a{color:var(--rust);text-underline-offset:3px}a:hover{color:var(--orange)}code{font:inherit;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#efe0d2;border-radius:6px;padding:.1em .35em}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;overflow:hidden;margin-top:22px;padding:44px clamp(24px,5vw,64px);border-radius:30px;background:linear-gradient(130deg,#351a10,#692c18 58%,#aa4d25);color:#fff7ef;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;right:-105px;top:-145px;width:390px;height:390px;border:60px solid rgba(255,255,255,.075);border-radius:50%}.brand{display:flex;gap:13px;align-items:center;font-weight:860;letter-spacing:.09em;text-transform:uppercase}.brand svg{width:48px;height:48px}.hero h1{font-size:clamp(2.45rem,7vw,5.3rem);line-height:1;margin:28px 0 14px}.hero .deck{max-width:900px;color:#f8ddca;font-size:clamp(1rem,2vw,1.25rem)}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.pill,.tag{display:inline-flex;align-items:center;border-radius:999px;font-weight:760;font-size:.82rem}.pill{padding:8px 12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}.stamp{margin:18px 0 0;color:#efc5ac;font-size:.86rem}.toolbar{position:sticky;top:6px;z-index:20;display:flex;flex-wrap:wrap;gap:8px;margin:18px 0;padding:11px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);box-shadow:0 7px 25px rgba(63,30,15,.08)}button,input{font:inherit}button{padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);cursor:pointer}button:hover,button.active{background:var(--rust);color:#fff;border-color:var(--rust)}.search{min-width:200px;flex:1;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}.section{margin:52px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.eyebrow{color:var(--copper);font-size:.78rem;font-weight:860;letter-spacing:.11em;text-transform:uppercase}.section h2{margin:0;font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.2}.note{font-size:.9rem;color:var(--muted)}.briefs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.brief{min-height:210px;padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow)}.brief .n{color:var(--orange);font-size:2.7rem;font-weight:900;line-height:1}.brief h3{margin:18px 0 8px;font-size:1.17rem}.brief p{margin:0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{position:relative;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:0 10px 30px rgba(68,32,17,.07)}.card.priority{grid-column:span 2;background:linear-gradient(120deg,#fff4e7,#fffdfa)}.card.priority:before{content:"";position:absolute;inset:0 auto 0 0;width:7px;border-radius:22px 0 0 22px;background:linear-gradient(var(--orange),var(--red))}.card[hidden]{display:none}.card-top{display:flex;align-items:start;justify-content:space-between;gap:12px}.card h3{margin:9px 0 11px;font-size:1.35rem;line-height:1.36}.date{white-space:nowrap;color:var(--muted);font-size:.86rem}.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:4px 9px;border:1px solid currentColor;color:var(--copper)}.tag.release{color:var(--green)}.tag.security{color:var(--red)}.tag.breaking{color:var(--gold)}.tag.report{color:var(--blue)}.tag.experimental{color:var(--violet)}.fact{margin:14px 0}.impact{margin:14px 0;padding:13px 15px;border-left:4px solid var(--copper);border-radius:14px;background:#f1e0d1}.impact b{color:var(--rust)}details{margin-top:15px;padding-top:12px;border-top:1px dashed var(--line)}summary{cursor:pointer;color:var(--rust);font-weight:780}details ul{margin-bottom:0;padding-left:1.2rem}.source{display:inline-flex;margin-top:14px;font-weight:780}.matrix{overflow:auto;margin-top:14px}.matrix table{width:100%;border-collapse:collapse;font-size:.9rem}.matrix th,.matrix td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}.matrix th{color:var(--muted)}.timeline{position:relative;padding-left:32px}.timeline:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:var(--line)}.event{position:relative;margin-bottom:20px;padding:17px 20px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}.event:before{content:"";position:absolute;left:-29px;top:23px;width:12px;height:12px;border-radius:50%;background:var(--copper);box-shadow:0 0 0 5px var(--bg)}.event time{color:var(--copper);font-weight:860}.event p{margin:5px 0 0;color:var(--muted)}.status{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:#eee0d3}.status article{padding:15px;border-radius:14px;background:rgba(255,255,255,.48)}.status h3{margin:4px 0;font-size:1rem}.background{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(120deg,#f3e6d9,#fff9f1)}.sources{columns:2;column-gap:40px;padding-left:1.2rem}.sources li{break-inside:avoid;margin-bottom:9px}.method{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}footer{padding:35px 0 60px;color:var(--muted);font-size:.9rem}.tiny{color:var(--muted);font-size:.81rem}
+    @media(max-width:760px){.wrap{width:min(100% - 20px,1180px)}.hero{margin-top:10px;padding:30px 22px;border-radius:22px}.briefs,.grid,.status{grid-template-columns:1fr}.card.priority{grid-column:span 1}.section{margin:38px 0}.section-head{align-items:start;flex-direction:column}.sources{columns:1}.card-top{display:block}.date{display:block;margin-top:7px}.toolbar{top:4px}.search{order:-1;flex-basis:100%}}
+    @media(prefers-color-scheme:dark){:root{--bg:#17100d;--paper:#211713;--ink:#f5e8de;--muted:#c7aa98;--line:#51372c;--rust:#ef9860;--shadow:0 18px 45px rgba(0,0,0,.3)}body{background:radial-gradient(circle at 8% 0,#5c2b17 0,transparent 25%),var(--bg)}code{background:#39261e}.impact{background:#312018}.status{background:#291b16}.status article,.background{background:rgba(255,255,255,.04)}}
+    @media print{body{background:white;color:#111;font-size:10.5pt}.hero{color:#111;background:white;border:1px solid #999;box-shadow:none}.hero .deck,.stamp{color:#333}.hero:after,.toolbar{display:none}.section{margin:28px 0}.brief,.card,.event,.status,.method,.background{background:white;box-shadow:none;break-inside:avoid}.grid{display:block}.card{margin-bottom:12px}.sources{columns:2}details>*{display:block!important}a{color:#111;text-decoration:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap hero">
+    <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#ee975d" stroke-width="6"/><path d="M32 3v12M32 49v12M3 32h12M49 32h12M11.5 11.5l8.5 8.5M44 44l8.5 8.5M52.5 11.5L44 20M20 44l-8.5 8.5" stroke="#fff2e8" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="10" fill="#ee975d"/></svg>Rust Weekly Signal · 中文版</div>
+    <h1>Rust 热点周报</h1>
+    <p class="deck">Rust 1.100 让 never type、核心分配器 API 与 DropGuard 正式稳定；同一周的安全公告则集中检验沙箱路径、密码学 FFI、DNSSEC、SSH、QUIC 与 MCP 的边界处理。</p>
+    <div class="meta"><span class="pill">本期日期 2026-11-16</span><span class="pill">覆盖 11-09 — 11-15</span><span class="pill">9 条精选动态</span><span class="pill">一手来源优先</span></div>
+    <p class="stamp">检索时间：2026-11-16 08:52（中国标准时间） · 事件日期按官方发布、公告签发或项目报告日期标注</p>
+  </header>
+
+  <main class="wrap">
+    <nav class="toolbar" aria-label="内容筛选"><input id="search" class="search" type="search" placeholder="搜索标题、标签或正文…"><button class="active" data-filter="all">全部</button><button data-filter="compiler">编译器 / 语言</button><button data-filter="cargo">Cargo / 工具</button><button data-filter="async">异步 / Web</button><button data-filter="security">安全</button><button data-filter="network">网络</button><button id="toggleDetails">展开全部</button><button id="printBtn">打印 / PDF</button></nav>
+
+    <section class="section" aria-labelledby="summary-title">
+      <div class="section-head"><div><div class="eyebrow">Executive brief</div><h2 id="summary-title">3 条重点速览</h2></div><p class="note">按实际影响排序</p></div>
+      <div class="briefs">
+        <article class="brief"><div class="n">01</div><h3>Rust 1.100 正式发布</h3><p><code>!</code> 可在任意类型位置使用，<code>Infallible</code> 成为其别名；核心 <code>Allocator</code> API 与 <code>DropGuard</code> 同步稳定。</p></article>
+        <article class="brief"><div class="n">02</div><h3>Cargo 增强供应链与构建可见性</h3><p>新增未使用依赖警告、统一构建目录哈希，并稳定 <code>global-min-publish-age</code> 依赖冷却策略。</p></article>
+        <article class="brief"><div class="n">03</div><h3>安全公告密集披露</h3><p><code>cap-primitives</code> 沙箱逃逸为本周最高优先级；Rust OpenSSL、Hickory、Russh、QUIC/libp2p、rmcp 与 Ammonia 均需按使用条件核对。</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="hot-title">
+      <div class="section-head"><div><div class="eyebrow">Priority desk</div><h2 id="hot-title">热点卡片</h2></div><p class="note">“本周披露”不等于修复版本本周才发布</p></div>
+      <div class="grid" id="cards">
+        <article class="card priority" data-cat="compiler" data-search="rust 1.100 never type allocator dropguard infallible fallback custom allocator">
+          <div class="card-top"><div class="tags"><span class="tag release">正式发布</span><span class="tag">Rust 1.100.0</span><span class="tag breaking">兼容性关注</span></div><time class="date">发布 2026-11-12</time></div>
+          <h3>1. Rust 1.100：never type、Allocator 核心 API 与 DropGuard 稳定</h3>
+          <p class="fact">经过多年稳定化尝试，<code>!</code> 现在可在任意类型位置命名；<code>std::convert::Infallible</code> 变为 <code>!</code> 的别名。标准库还稳定了 <code>Allocator</code> 核心接口及 <code>Vec</code>/<code>Box</code> 的自定义分配器入口，并新增在所有退出路径运行闭包的 <code>core::mem::DropGuard</code>。</p>
+          <div class="impact"><b>为什么重要：</b><code>Result&lt;T, !&gt;</code> 等无失败 API 可以直接表达；库作者能开始在稳定版为 Vec/Box 提供分配器参数；DropGuard 适合回滚、清理和“全部成功或恢复原状”的局部事务。</div>
+          <details><summary>升级边界与兼容性风险</summary><ul><li>Rust 2015/2018/2021 的 never-type fallback 从 <code>()</code> 改为 <code>!</code>；少量依赖泛型推导或忽略泛型返回值的代码可能报错或出现更多 unreachable 诊断。</li><li><code>Infallible</code> 与 <code>!</code> 变成同一类型，基于两者“不同类型”分别实现 trait 的代码可能产生冲突；先在 CI 上运行完整 workspace 与所有 feature。</li><li>Allocator 只是核心基础，目前主要覆盖 Vec/Box 等已列出的 API，不能推断所有集合已支持。</li></ul></details>
+          <a class="source" href="https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/">Rust 官方发布公告 ↗</a>&nbsp; · &nbsp;<a href="https://doc.rust-lang.org/releases.html#version-11000-2026-11-12">完整发布说明</a>
+        </article>
+
+        <article class="card priority" data-cat="cargo security" data-search="cargo 1.100 unused dependencies build directory cache collision min publish age cooldown supply chain">
+          <div class="card-top"><div class="tags"><span class="tag release">随 1.100 稳定</span><span class="tag">Cargo</span><span class="tag">供应链</span></div><time class="date">发布 2026-11-12</time></div>
+          <h3>2. Cargo 1.100：未使用依赖提示、缓存布局调整与依赖冷却</h3>
+          <p class="fact">Cargo 新增默认 warn 的 <code>cargo::unused_dependencies</code> lint；构建目录现在一致地把构建配置哈希放进父目录，以减少不同 feature、配置和 worktree 间的缓存碰撞；<code>[registry] global-min-publish-age = "3 days"</code> 则允许解析器跳过发布不足指定时间的新版本。</p>
+          <div class="impact"><b>实际影响：</b>大型 workspace 更容易发现遗留依赖，跨 worktree 缓存行为更可预测；依赖冷却能为恶意版本发现留出时间窗，但不是代码审计、锁文件和来源验证的替代品。</div>
+          <details><summary>启用条件与迁移提醒</summary><ul><li>未使用依赖警告只有在构建了可能使用该依赖的全部 target 时才可靠；只跑 <code>cargo check --bin foo</code> 不足以下结论，dev-dependencies 暂不报告。</li><li>直接依赖旧 <code>target</code> 内部布局的脚本或 workaround 可能失效，升级前检查制品收集、缓存键、CI 路径与 <code>cargo#17287</code>。</li><li><code>cargo install</code> 会忽略最小发布时间；无 <code>pubtime</code> 的 registry 版本也不会被冷却。紧急升级可精确指定版本并通过环境变量单次覆盖。</li></ul></details>
+          <a class="source" href="https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/#reporting-unused-dependencies-in-cargo">Cargo 变更原文 ↗</a>
+        </article>
+
+        <article class="card priority" data-cat="security" data-search="cap primitives sandbox symlink trailing slash path traversal wasmtime wasi 3.4.6 4.0.3">
+          <div class="card-top"><div class="tags"><span class="tag security">Critical · CVSS 9.0</span><span class="tag">沙箱逃逸</span><span class="tag">cap-std / WASI</span></div><time class="date">公告 2026-11-11</time></div>
+          <h3>3. cap-primitives：路径或符号链接末尾斜杠可逃出沙箱</h3>
+          <p class="fact">解析器逐段打开沙箱内路径，并依赖最后一段的 <code>O_NOFOLLOW</code> 阻止符号链接；当路径以 <code>/</code> 结束时，系统不再把该组件视为最后一段，链接可被跟随并返回沙箱外句柄。读写、列目录、规范化、创建、删除与重命名均可能越界。</p>
+          <div class="impact"><b>适用范围：</b>受影响解析器用于 Windows、macOS、缺少 <code>O_RESOLVE_BENEATH</code> 的 FreeBSD，以及 Linux 5.6 之前或 seccomp 拒绝 <code>openat2</code> 的环境；cap-std 等上层 crate 会继承风险。仅去掉用户路径末尾斜杠不是可靠缓解，因为符号链接目标本身也可带斜杠。</div>
+          <details><summary>升级建议</summary><ul><li>3.x 分支升级到 <code>cap-primitives &gt;=3.4.6,&lt;4.0.0</code>；4.x 升级到 <code>&gt;=4.0.3</code>。</li><li>用 <code>cargo tree -i cap-primitives</code> 找出 cap-std、WASI 或其他间接依赖；不要只检查直接依赖。</li><li>升级后在实际部署内核和 seccomp 配置下测试 symlink、尾斜杠、根路径目标与目录重命名。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0482.html">RustSec RUSTSEC-2026-0482 ↗</a>
+        </article>
+
+        <article class="card" data-cat="security" data-search="openssl rust bindings safe code buffer overflow memory corruption aes key wrap derive digest ocsp pem 0.10.80">
+          <div class="card-top"><div class="tags"><span class="tag security">内存安全 · 8 项</span><span class="tag">openssl crate</span><span class="tag">安全 API 可达</span></div><time class="date">公告 11-09 / 11-10</time></div>
+          <h3>4. Rust OpenSSL 绑定集中披露八项越界写、信息泄露与 UB</h3>
+          <p class="fact">公告覆盖 <code>aes::unwrap_key</code>、密钥派生、digest final、AES key-wrap-with-padding、PSK/DTLS cookie 回调、PEM 密码回调和 OCSP responder 字符串。多项问题可从安全 Rust API 触发，后果包括堆/栈越界写、越界读和构造无效 UTF-8 <code>&amp;str</code>。</p>
+          <div class="impact"><b>为什么重要：</b>“使用安全 Rust”不能弥补 FFI 包装层对输出长度、回调长度或外部字符串的错误假设。是否可由远端直接触发取决于具体 API、密码算法、OpenSSL 版本及攻击者对证书或缓冲区长度的控制。</div>
+          <details><summary>版本与条件</summary><ul><li>统一升级到 <code>openssl &gt;=0.10.80</code> 可覆盖本批 0.10.78、0.10.79 与 0.10.80 的修复。</li><li>密钥派生溢出主要影响 OpenSSL 1.1.x/LibreSSL，OpenSSL 3.x 自身会检查长度；但这不代表可忽略其他 Rust 包装层公告。</li><li>AES wrap-with-padding 只影响相应 cipher；OCSP/PEM 路径需要不可信证书或异常回调。升级前仍应按实际调用面排优先级。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0463.html">AES unwrap 公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0473.html">derive 公告</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0477.html">in-place cipher 公告</a>&nbsp; · &nbsp;<a href="https://rustsec.org/packages/openssl.html">全部 openssl 公告</a>
+        </article>
+
+        <article class="card" data-cat="security network async" data-search="hickory dns dnssec resolver forged answers nsec nsec3 recursor amplification 0.26.2">
+          <div class="card-top"><div class="tags"><span class="tag security">DNSSEC / DoS</span><span class="tag">Hickory DNS</span><span class="tag report">本周披露</span></div><time class="date">公告 11-11 — 11-13</time></div>
+          <h3>5. Hickory DNS 批量公告：DNSSEC 验证错误、伪造结果与递归放大</h3>
+          <p class="fact">多条公告显示旧验证路径可能接受错误 zone 的 NSEC/NSEC3 证明、无关但签名有效的 RRset，或让 <code>Resolver::lookup</code> 在校验为 bogus 时仍返回成功；递归器还存在 glueless referral 宽度无上限和循环 sibling delegation，能放大上游查询或耗尽资源。</p>
+          <div class="impact"><b>实际影响：</b>启用 DNSSEC 并把成功 lookup 视为可信结果的应用，可能接受被篡改的回答；运行递归器的服务还需面对远端资源耗尽。公告本周签发，但 0.26.2 修复版本早在此前发布，不能写成“本周新版本”。</div>
+          <details><summary>升级路径</summary><ul><li>当前 0.26 系列至少使用 <code>hickory-resolver/net &gt;=0.26.2</code>；核对 DNSSEC 与 <code>recursor</code> feature。</li><li>旧 <code>hickory-proto</code> 验证代码的部分公告没有该 crate 内的修复版本；验证逻辑已迁到 hickory-net，需迁移到 0.26.2+。</li><li>旧 <code>hickory-recursor</code> 也没有修复版；应改用带 <code>recursor</code> feature 的 hickory-resolver 0.26.2+。这是 crate 结构迁移，需回归配置与 API。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0514.html">Resolver bogus 结果公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0505.html">NSEC3 zone 公告</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0521.html">递归放大公告</a>
+        </article>
+
+        <article class="card" data-cat="security network async" data-search="russh ssh pre auth memory compression agent confirm channel 0.65.0 0.63.1">
+          <div class="card-top"><div class="tags"><span class="tag security">SSH · 6 项</span><span class="tag">Russh</span><span class="tag">预认证 DoS</span></div><time class="date">公告 2026-11-12</time></div>
+          <h3>6. Russh：默认压缩、消息字段与交互认证均出现预认证内存风险</h3>
+          <p class="fact">六项公告包括压缩后 SSH packet 无大小上限、字段在验证前分配、keyboard-interactive response count 触发巨额预分配、客户端对未打开 channel 执行回调，以及 SSH agent 忽略 confirm-constrained key 的确认步骤。压缩问题在默认 server 配置可被未认证客户端触发。</p>
+          <div class="impact"><b>为什么重要：</b>Russh 常用于自建 SSH 服务、终端代理与设备管理；攻击点发生在认证前或信任远端服务器的客户端路径，连接限速并不能替代单包/单字段边界。</div>
+          <details><summary>升级与分支差异</summary><ul><li>若可接受当前 API，升级到 <code>russh &gt;=0.65.0</code> 可覆盖本批最高修复门槛；升级前检查项目变更说明与 MSRV。</li><li>只处理 DoS 的最低修复分散在 0.60.1、0.61.0、0.61.1；客户端 channel 修复需 0.63.1，agent confirm 修复需 0.65.0。</li><li>禁用 zlib 可缓解解压炸弹，但不能修复字段分配、认证响应计数或 agent 授权逻辑。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0493.html">解压炸弹公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0494.html">字段分配公告</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0495.html">Agent confirm 公告</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0496.html">交互认证公告</a>
+        </article>
+
+        <article class="card" data-cat="security network async" data-search="quinn quic libp2p gossipsub rendezvous retry token stream limit udp remote panic memory exhaustion">
+          <div class="card-top"><div class="tags"><span class="tag security">QUIC / P2P</span><span class="tag">远程 DoS</span><span class="tag report">本周披露</span></div><time class="date">公告 2026-11-13</time></div>
+          <h3>7. Quinn 与 rust-libp2p 批量披露流上限绕过、panic 与无界状态</h3>
+          <p class="fact"><code>quinn-proto</code> 可因一个 MAX_STREAM_DATA 打开远超限制的双向流，客户端也可被超长 Retry token 诱发 panic 或超大分配；<code>quinn-udp</code> 在部分平台可能因截断报文进入忙循环。libp2p 侧涉及 QUIC 证书到期竞态 panic、Rendezvous 注册/cookie 无界增长，以及 Gossipsub GRAFT/PRUNE 状态膨胀与时间溢出。</p>
+          <div class="impact"><b>实际影响：</b>多数攻击无需应用层认证，只需能建立 QUIC/libp2p 连接或在握手阶段回应；端点可能 OOM、panic、占满事件循环或持续产出虚假流。</div>
+          <details><summary>最低修复版本</summary><ul><li><code>quinn-proto &gt;=0.11.19</code>；<code>quinn-udp &gt;=0.5.16,&lt;0.6.0</code> 或 <code>&gt;=0.6.3</code>。</li><li><code>libp2p-quic &gt;=0.13.1</code>；<code>libp2p-rendezvous &gt;=0.17.1</code>。</li><li>Gossipsub 0.49 至少 0.49.5；0.50 系列还应使用包含 PRUNE unknown-topic 修复的 <code>&gt;=0.50.1</code>。检查顶层 libp2p 解析出的子 crate，而非只看 umbrella 版本。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0523.html">Quinn stream limit ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0524.html">Retry token</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0526.html">Rendezvous</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0534.html">Gossipsub</a>
+        </article>
+
+        <article class="card" data-cat="security async network" data-search="rmcp rust sdk mcp oauth ssrf streamable http tool schema cache response body 3.9.0">
+          <div class="card-top"><div class="tags"><span class="tag security">MCP · 3 项</span><span class="tag">rmcp</span><span class="tag">HTTP / OAuth</span></div><time class="date">公告 2026-11-09</time></div>
+          <h3>8. rmcp 修复 OAuth SSRF 与 Streamable HTTP 双向内存耗尽</h3>
+          <p class="fact">OAuth 客户端只检查主机字符串而不解析地址，恶意 MCP server 可把发现请求引向内网；Streamable HTTP server 的工具 schema cache 对未知工具名也无限增长；客户端则会无上限缓冲 JSON 或非 2xx 响应体，甚至可在 initialize 阶段被无限 chunked body 拖至 OOM。</p>
+          <div class="impact"><b>适用条件：</b>schema cache 影响 3.0.0–3.5.x、协议版本 2026-07-28+ 的 Streamable HTTP server；SSRF 影响 2.0.0–3.6.x OAuth client；响应缓冲需恶意/被控 MCP server，修复门槛最高。</div>
+          <details><summary>升级建议</summary><ul><li>统一升级到 <code>rmcp &gt;=3.9.0</code>，同时覆盖 3.6.0、3.7.0 与 3.9.0 三段修复。</li><li>无法立即升级时，服务端在 Streamable HTTP 前强制认证并拒绝未知工具；客户端限制可访问网络、禁访问云元数据和私网。</li><li>代理层 response size 限额只能作为纵深防御；必须验证分块响应、重定向及 DNS 解析后的目标地址。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0457.html">OAuth SSRF 公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0461.html">Server cache 公告</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0462.html">Client body 公告</a>
+        </article>
+
+        <article class="card" data-cat="security async" data-search="ammonia html sanitizer svg mathml mutation xss 4.2.5 4.1.9 3.3.5">
+          <div class="card-top"><div class="tags"><span class="tag security">Web XSS</span><span class="tag">Ammonia</span><span class="tag">条件触发</span></div><time class="date">公告 2026-11-13</time></div>
+          <h3>9. Ammonia：SVG/MathML 命名空间切换可造成 mutation XSS</h3>
+          <p class="fact">攻击者可构造在 HTML 与外来 XML 命名空间中解析结果不同的标记；过滤器移除 SVG/MathML 根标签后，保留下来的子标签可能被浏览器按 HTML 重新解释，从而执行 JavaScript。</p>
+          <div class="impact"><b>风险边界：</b>公告认为利用需要应用显式允许 <code>title</code>、<code>textarea</code>、<code>iframe</code>、<code>style</code>、<code>script</code> 等 raw-text 标签之一；这些标签默认均不允许。因此默认配置不应受影响，但自定义富文本白名单需立即检查。</div>
+          <details><summary>修复分支</summary><ul><li>4.2 系列升级到 <code>&gt;=4.2.5</code>；4.1 系列到 <code>&gt;=4.1.9,&lt;4.2.0</code>；3.x 到 <code>&gt;=3.3.5,&lt;4.0.0</code>。</li><li>升级前可移除 raw-text 标签和不必要的 MathML/SVG 允许项；回归测试必须让结果进入真实浏览器 DOM，而不只是比较过滤后字符串。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0533.html">RustSec RUSTSEC-2026-0533 ↗</a>&nbsp; · &nbsp;<a href="https://github.com/rust-ammonia/ammonia/pull/269">修复 PR</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="timeline-title">
+      <div class="section-head"><div><div class="eyebrow">Chronology</div><h2 id="timeline-title">事件时间线</h2></div><p class="note">按正式发布或公告签发日期</p></div>
+      <div class="timeline">
+        <article class="event"><time>11 月 9 日</time><p>rmcp 三项 HTTP/OAuth 公告与 OpenSSL AES unwrap 越界写公告签发。</p></article>
+        <article class="event"><time>11 月 10 日</time><p>Rust OpenSSL 绑定继续披露密钥派生、digest、cipher、回调和 OCSP/PEM 安全问题。</p></article>
+        <article class="event"><time>11 月 11 日</time><p>cap-primitives CVSS 9.0 沙箱逃逸公告签发；Rust 项目发布 GSoC 2026 总结。</p></article>
+        <article class="event"><time>11 月 12 日</time><p>Rust 1.100.0 正式发布；Russh 与 Hickory DNSSEC/递归器公告集中签发。</p></article>
+        <article class="event"><time>11 月 13 日</time><p>Quinn、rust-libp2p、Hickory 与 Ammonia 新一批公告发布。</p></article>
+      </div>
+    </section>
+
+    <section class="section background" aria-labelledby="background-title">
+      <div class="eyebrow">Project update · 非安全主榜</div>
+      <h2 id="background-title">Rust GSoC 2026：13 个项目全部通过最终评估</h2>
+      <p>Rust 项目于 11 月 11 日发布年度总结：第三次参与 Google Summer of Code，共 13 个项目，最后一个项目在 11 月完成，全部通过最终评估。内容覆盖编译器、Cargo、rustdoc、标准库、调试与生态工具；这是项目成果回顾，不应写成这些功能全部已经稳定发布。</p>
+      <p><a href="https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/">Rust 官方 GSoC 2026 总结 ↗</a></p>
+    </section>
+
+    <section class="section status" aria-labelledby="status-title">
+      <article><div class="eyebrow">Release status</div><h3 id="status-title">稳定能力与公告分离</h3><p class="tiny">Rust/Cargo 1.100 是本周正式发布；Hickory、Quinn、libp2p 等多数条目是本周签发公告，修复版本可能更早存在。</p></article>
+      <article><div class="eyebrow">Ecosystem check</div><h3>Tokio / Axum / Serde / SQLx</h3><p class="tiny">11 月 9 日至 15 日未发现足以压过上述稳定版与安全事件的重要正式发布；本期不为凑数单列。</p></article>
+      <article><div class="eyebrow">Editorial count</div><h3>9 条主榜，7 个安全主题</h3><p class="tiny">这是本页编辑合并后的主题数量，不是漏洞趋势、项目质量、生态排名或量化热度。</p></article>
+    </section>
+
+    <section class="section" aria-labelledby="sources-title">
+      <div class="section-head"><div><div class="eyebrow">Primary sources</div><h2 id="sources-title">来源区</h2></div><p class="note">关键事实均回到官方发布、仓库或 RustSec</p></div>
+      <ol class="sources">
+        <li><a href="https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/">Rust 1.100.0 官方公告</a></li>
+        <li><a href="https://doc.rust-lang.org/releases.html#version-11000-2026-11-12">Rust 1.100.0 完整发布说明</a></li>
+        <li><a href="https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/">Rust GSoC 2026 总结</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0482.html">cap-primitives 沙箱逃逸</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0463.html">openssl AES unwrap 越界写</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0473.html">openssl derive 缓冲区溢出</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0474.html">openssl OCSP 无效 UTF-8</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0475.html">openssl digest_final 溢出</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0476.html">openssl cipher_update 溢出</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0477.html">openssl cipher_update_inplace 溢出</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0478.html">openssl PSK/cookie 回调</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0479.html">openssl PEM 密码回调</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0514.html">Hickory Resolver DNSSEC 校验</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0505.html">Hickory NSEC3 zone 校验</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0521.html">Hickory 递归器 NXNS 放大</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0492.html">Russh 客户端 channel 回调</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0493.html">Russh 解压内存耗尽</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0494.html">Russh 消息字段分配</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0495.html">Russh Agent confirm</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0496.html">Russh 交互认证分配</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0523.html">Quinn stream limit</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0524.html">Quinn Retry token</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0538.html">Quinn UDP 忙循环</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0525.html">libp2p QUIC panic</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0526.html">libp2p Rendezvous 注册</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0534.html">libp2p Gossipsub PRUNE</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0457.html">rmcp OAuth SSRF</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0461.html">rmcp Tool schema cache</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0462.html">rmcp Response body</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0533.html">Ammonia mutation XSS</a></li>
+      </ol>
+      <div class="method"><b>资料完整性提示：</b>主体覆盖 2026-11-09 至 2026-11-15，检索截至 2026-11-16 08:52（中国标准时间）。优先使用 Rust 官方博客、官方发布说明、RustSec 和项目原始修复记录；社区周报只作候选发现。本周安全公告密集，相关条目按项目和攻击面合并，未拆开凑数。多项漏洞在本周才由 RustSec 签发，但修复版本可能早已发布，正文已明确区分“本周披露”与“本周发布”。所有升级建议都应结合直接/间接依赖、启用 feature、MSRV、目标平台和主版本迁移风险验证。</div>
+    </section>
+  </main>
+
+  <footer class="wrap">Rust 热点周报 · 2026-11-16<br><span class="tiny">本页“9 条精选”与分类计数仅为编辑整理，不代表市场份额、漏洞趋势、项目排名或量化热度。</span></footer>
+  <script>
+    const cards=[...document.querySelectorAll('.card[data-cat]')],filters=[...document.querySelectorAll('[data-filter]')],search=document.getElementById('search');let active='all';
+    function refresh(){const q=search.value.trim().toLowerCase();cards.forEach(c=>{const byCat=active==='all'||c.dataset.cat.split(' ').includes(active);const hay=(c.dataset.search+' '+c.textContent).toLowerCase();c.hidden=!(byCat&&(!q||hay.includes(q)));});}
+    filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;refresh();}));search.addEventListener('input',refresh);
+    let opened=false;document.getElementById('toggleDetails').addEventListener('click',e=>{opened=!opened;document.querySelectorAll('details').forEach(d=>d.open=opened);e.currentTarget.textContent=opened?'收起全部':'展开全部';});document.getElementById('printBtn').addEventListener('click',()=>window.print());
+  </script>
+</body>
+</html>

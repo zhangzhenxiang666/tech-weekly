@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "column": "ai",
+  "date": "2026-11-16",
+  "title": "AI 可视化周报｜2026-11-16",
+  "summary": "原文整理 11 项 AI 动态，涵盖前沿模型、Agent 的交互与检索及支付能力、中国开发工具链和开放权重许可边界。",
+  "coverage": "2026-11-09 至 2026-11-15；期刊日期 2026-11-16。检索于 2026-11-16（北京时间）。",
+  "provenance": "来自用户指定原始对话及持久文件的当期 HTML 周报，按字节保留。归档阶段核验文件日期、完整性、SHA-256，并检查静态脚本与外链；未重新逐条核验新闻事实，也未复现项目或模型评测。来源链接摘自原文。保留正式发布、预览、分批开放、验证后访问及开放权重的区别；厂商与合作方自述未改写为独立评测结果，许可证地域与商业门槛按原文保留。站点导览不替代原文。",
+  "original": {
+    "path": "ai-weekly-2026-11-16.html",
+    "sha256": "c58c2783c45dc40f5cf5f30671cc9bf0a21b2132ecdb1c81df6ebd3965099c8c"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "Anthropic 发布",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+      "id": "source-2",
+      "title": "系统卡入口",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2-system-card"
+    },
+    {
+      "id": "source-3",
+      "title": "Google 官方发布",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+    },
+    {
+      "id": "source-4",
+      "title": "开发者文档",
+      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-v4"
+    },
+    {
+      "id": "source-5",
+      "title": "OpenAI 官方发布",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+    },
+    {
+      "id": "source-6",
+      "title": "产品发布说明",
+      "url": "https://openai.com/products/release-notes/"
+    },
+    {
+      "id": "source-7",
+      "title": "官方更新日志",
+      "url": "https://api-docs.deepseek.com/updates/"
+    },
+    {
+      "id": "source-8",
+      "title": "模型与能力定价",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    },
+    {
+      "id": "source-9",
+      "title": "MiniMax 发布",
+      "url": "https://www.minimax.io/blog/minimax-h3-image"
+    },
+    {
+      "id": "source-10",
+      "title": "模型卡与权重",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+    },
+    {
+      "id": "source-11",
+      "title": "许可证原文",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/blob/main/LICENSE"
+    },
+    {
+      "id": "source-12",
+      "title": "Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/"
+    },
+    {
+      "id": "source-13",
+      "title": "A2UI 仓库",
+      "url": "https://github.com/a2ui-project/a2ui"
+    },
+    {
+      "id": "source-14",
+      "title": "文档与 Quickstart",
+      "url": "https://a2ui.org/"
+    },
+    {
+      "id": "source-15",
+      "title": "官方 Releases",
+      "url": "https://github.com/QwenLM/qwen-code/releases"
+    },
+    {
+      "id": "source-16",
+      "title": "仓库与许可证",
+      "url": "https://github.com/QwenLM/qwen-code"
+    },
+    {
+      "id": "source-17",
+      "title": "11 月 12 日周更",
+      "url": "https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-11-12/"
+    },
+    {
+      "id": "source-18",
+      "title": "AWS GA 公告",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-web-search-api/"
+    },
+    {
+      "id": "source-19",
+      "title": "技术指南",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/"
+    },
+    {
+      "id": "source-20",
+      "title": "ggml-org 发布文章",
+      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
+    },
+    {
+      "id": "source-21",
+      "title": "llama.cpp 仓库",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "source-22",
+      "title": "Google 技术公告",
+      "url": "https://developers.googleblog.com/en/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/"
+    },
+    {
+      "id": "source-23",
+      "title": "MaxText 仓库",
+      "url": "https://github.com/AI-Hypercomputer/maxtext"
+    },
+    {
+      "id": "source-24",
+      "title": "NIST 公告",
+      "url": "https://csrc.nist.gov/News/2026/adversarial-machine-learning-taxonomy-2026-draft"
+    },
+    {
+      "id": "source-25",
+      "title": "草案出版页",
+      "url": "https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd"
+    }
+  ]
+}

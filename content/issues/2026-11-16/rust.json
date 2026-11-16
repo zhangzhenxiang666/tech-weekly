@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "column": "rust",
+  "date": "2026-11-16",
+  "title": "Rust 热点周报｜2026-11-16",
+  "summary": "原文整理 9 条 Rust 动态，涵盖 Rust 1.100 与 Cargo 更新，以及沙箱路径、密码学 FFI、DNSSEC、SSH、QUIC、MCP 等安全边界。",
+  "coverage": "2026-11-09 至 2026-11-15；期刊日期 2026-11-16。检索截至 2026-11-16 08:52（中国标准时间）。",
+  "provenance": "来自用户指定原始对话及持久文件的当期 HTML 周报，按字节保留。归档阶段核验文件日期、完整性、SHA-256，并检查静态脚本与外链；未重新逐条核验新闻事实，也未复现项目或模型评测。来源链接摘自原文。保留“本周披露”与“本周发布”的区别，部分安全修复版本早于本期发布；升级建议须结合依赖关系、feature、MSRV、目标平台和主版本迁移风险验证。站点导览不替代原文。",
+  "original": {
+    "path": "rust-weekly-2026-11-16.html",
+    "sha256": "4c2cc7e63d89df3819efffa6d1f572d17ea875e2d979beb47e61a6b6782f579a"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "Rust 官方发布公告 ↗",
+      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/"
+    },
+    {
+      "id": "source-2",
+      "title": "完整发布说明",
+      "url": "https://doc.rust-lang.org/releases.html#version-11000-2026-11-12"
+    },
+    {
+      "id": "source-3",
+      "title": "Cargo 变更原文 ↗",
+      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/#reporting-unused-dependencies-in-cargo"
+    },
+    {
+      "id": "source-4",
+      "title": "RustSec RUSTSEC-2026-0482 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0482.html"
+    },
+    {
+      "id": "source-5",
+      "title": "AES unwrap 公告 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0463.html"
+    },
+    {
+      "id": "source-6",
+      "title": "derive 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0473.html"
+    },
+    {
+      "id": "source-7",
+      "title": "in-place cipher 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0477.html"
+    },
+    {
+      "id": "source-8",
+      "title": "全部 openssl 公告",
+      "url": "https://rustsec.org/packages/openssl.html"
+    },
+    {
+      "id": "source-9",
+      "title": "Resolver bogus 结果公告 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0514.html"
+    },
+    {
+      "id": "source-10",
+      "title": "NSEC3 zone 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0505.html"
+    },
+    {
+      "id": "source-11",
+      "title": "递归放大公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0521.html"
+    },
+    {
+      "id": "source-12",
+      "title": "解压炸弹公告 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0493.html"
+    },
+    {
+      "id": "source-13",
+      "title": "字段分配公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0494.html"
+    },
+    {
+      "id": "source-14",
+      "title": "Agent confirm 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0495.html"
+    },
+    {
+      "id": "source-15",
+      "title": "交互认证公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0496.html"
+    },
+    {
+      "id": "source-16",
+      "title": "Quinn stream limit ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0523.html"
+    },
+    {
+      "id": "source-17",
+      "title": "Retry token",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0524.html"
+    },
+    {
+      "id": "source-18",
+      "title": "Rendezvous",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0526.html"
+    },
+    {
+      "id": "source-19",
+      "title": "Gossipsub",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0534.html"
+    },
+    {
+      "id": "source-20",
+      "title": "OAuth SSRF 公告 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0457.html"
+    },
+    {
+      "id": "source-21",
+      "title": "Server cache 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0461.html"
+    },
+    {
+      "id": "source-22",
+      "title": "Client body 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0462.html"
+    },
+    {
+      "id": "source-23",
+      "title": "RustSec RUSTSEC-2026-0533 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0533.html"
+    },
+    {
+      "id": "source-24",
+      "title": "修复 PR",
+      "url": "https://github.com/rust-ammonia/ammonia/pull/269"
+    },
+    {
+      "id": "source-25",
+      "title": "Rust 官方 GSoC 2026 总结 ↗",
+      "url": "https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/"
+    },
+    {
+      "id": "source-26",
+      "title": "openssl OCSP 无效 UTF-8",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0474.html"
+    },
+    {
+      "id": "source-27",
+      "title": "openssl digest_final 溢出",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0475.html"
+    },
+    {
+      "id": "source-28",
+      "title": "openssl cipher_update 溢出",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0476.html"
+    },
+    {
+      "id": "source-29",
+      "title": "openssl PSK/cookie 回调",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0478.html"
+    },
+    {
+      "id": "source-30",
+      "title": "openssl PEM 密码回调",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0479.html"
+    },
+    {
+      "id": "source-31",
+      "title": "Russh 客户端 channel 回调",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0492.html"
+    },
+    {
+      "id": "source-32",
+      "title": "Quinn UDP 忙循环",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0538.html"
+    },
+    {
+      "id": "source-33",
+      "title": "libp2p QUIC panic",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0525.html"
+    }
+  ]
+}
