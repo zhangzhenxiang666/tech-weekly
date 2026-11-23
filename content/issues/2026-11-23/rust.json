@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "column": "rust",
+  "date": "2026-11-23",
+  "title": "Rust 热点周报｜2026-11-23",
+  "summary": "原文整理 7 条 Rust 动态，覆盖 nightly 默认双线程并行前端、WASI 和基础依赖安全更新，以及 SQLx 0.9.1。",
+  "coverage": "2026-11-16 至 2026-11-22；期刊日期 2026-11-23。检索截至 2026-11-23 08:51（中国标准时间）。",
+  "provenance": "从持久文件库取得当期原件，核对正文期刊日期、范围和完整性。保留 nightly 与稳定版的区别、官方基准适用范围，以及修复及升级的依赖、feature、MSRV、目标平台和主版本迁移限制。 归档按字节保留原件，核验 SHA-256、HTML 完整性、静态脚本和外链。来源链接摘自原文；未重新逐条核验新闻事实，也未复现项目或模型评测。站点导览不替代原文。",
+  "original": {
+    "path": "rust-weekly-2026-11-23.html",
+    "sha256": "4d70d11da7caf76eaeb7b15298f91aac1dfcc42619032d0414d01e9007b97571"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "项目安全公告 ↗",
+      "url": "https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-f2pq-268w-886c"
+    },
+    {
+      "id": "source-2",
+      "title": "RustSec",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0587.html"
+    },
+    {
+      "id": "source-3",
+      "title": "Rust 官方公告 ↗",
+      "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/"
+    },
+    {
+      "id": "source-4",
+      "title": "RustSec RUSTSEC-2026-0592 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0592.html"
+    },
+    {
+      "id": "source-5",
+      "title": "修复 PR",
+      "url": "https://github.com/servo/rust-url/pull/1186"
+    },
+    {
+      "id": "source-6",
+      "title": "panic-safe Drop 公告 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0577.html"
+    },
+    {
+      "id": "source-7",
+      "title": "Treiber race",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0580.html"
+    },
+    {
+      "id": "source-8",
+      "title": "Deque 越界写",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0581.html"
+    },
+    {
+      "id": "source-9",
+      "title": "项目安全公告 ↗",
+      "url": "https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-43j2-gcp4-m22g"
+    },
+    {
+      "id": "source-10",
+      "title": "RustSec",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0568.html"
+    },
+    {
+      "id": "source-11",
+      "title": "ML-KEM 公告 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0585.html"
+    },
+    {
+      "id": "source-12",
+      "title": "ML-DSA 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0586.html"
+    },
+    {
+      "id": "source-13",
+      "title": "SQLx 官方 Changelog ↗",
+      "url": "https://github.com/transact-rs/sqlx/blob/main/CHANGELOG.md#091---2026-11-17"
+    },
+    {
+      "id": "source-14",
+      "title": "RUSTSEC-2026-0574 · heapless UAF",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0574.html"
+    },
+    {
+      "id": "source-15",
+      "title": "RUSTSEC-2026-0575 · SPSC ordering",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0575.html"
+    },
+    {
+      "id": "source-16",
+      "title": "RUSTSEC-2026-0576 · IndexMap",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0576.html"
+    },
+    {
+      "id": "source-17",
+      "title": "RUSTSEC-2026-0578 · zeroize",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0578.html"
+    },
+    {
+      "id": "source-18",
+      "title": "RUSTSEC-2026-0579 · Deque TryFrom",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0579.html"
+    },
+    {
+      "id": "source-19",
+      "title": "RUSTSEC-2026-0582 · IndexMap capacity",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0582.html"
+    }
+  ]
+}

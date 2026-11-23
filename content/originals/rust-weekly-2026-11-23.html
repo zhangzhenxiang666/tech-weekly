@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#b65a2d">
+  <title>Rust 热点周报｜2026-11-23</title>
+  <style>
+    :root{--bg:#f6eee5;--paper:#fffaf4;--ink:#2e1c15;--muted:#745b4d;--rust:#963f20;--copper:#b65a2d;--orange:#eb8848;--line:#dfc7b4;--red:#a3312d;--green:#287553;--blue:#326c8e;--violet:#6d50a0;--gold:#9b6716;--shadow:0 16px 42px rgba(75,36,17,.12);--radius:22px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 7% 0,#f3bf8d 0,transparent 27%),linear-gradient(#f2deca,var(--bg) 32rem);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;line-height:1.7}a{color:var(--rust);text-underline-offset:3px}a:hover{color:var(--orange)}code{font:inherit;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#efe0d2;border-radius:6px;padding:.1em .35em}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;overflow:hidden;margin-top:22px;padding:44px clamp(24px,5vw,64px);border-radius:30px;background:linear-gradient(130deg,#341a10,#682c18 58%,#a94c24);color:#fff7ef;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;right:-105px;top:-145px;width:390px;height:390px;border:60px solid rgba(255,255,255,.075);border-radius:50%}.brand{display:flex;gap:13px;align-items:center;font-weight:860;letter-spacing:.09em;text-transform:uppercase}.brand svg{width:48px;height:48px}.hero h1{font-size:clamp(2.45rem,7vw,5.3rem);line-height:1;margin:28px 0 14px}.hero .deck{max-width:900px;color:#f8ddca;font-size:clamp(1rem,2vw,1.25rem)}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.pill,.tag{display:inline-flex;align-items:center;border-radius:999px;font-weight:760;font-size:.82rem}.pill{padding:8px 12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}.stamp{margin:18px 0 0;color:#efc5ac;font-size:.86rem}.toolbar{position:sticky;top:6px;z-index:20;display:flex;flex-wrap:wrap;gap:8px;margin:18px 0;padding:11px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);box-shadow:0 7px 25px rgba(63,30,15,.08)}button,input{font:inherit}button{padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);cursor:pointer}button:hover,button.active{background:var(--rust);color:#fff;border-color:var(--rust)}.search{min-width:200px;flex:1;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}.section{margin:52px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.eyebrow{color:var(--copper);font-size:.78rem;font-weight:860;letter-spacing:.11em;text-transform:uppercase}.section h2{margin:0;font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.2}.note{font-size:.9rem;color:var(--muted)}.briefs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.brief{min-height:205px;padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow)}.brief .n{color:var(--orange);font-size:2.7rem;font-weight:900;line-height:1}.brief h3{margin:18px 0 8px;font-size:1.17rem}.brief p{margin:0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{position:relative;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:0 10px 30px rgba(68,32,17,.07)}.card.priority{grid-column:span 2;background:linear-gradient(120deg,#fff4e7,#fffdfa)}.card.priority:before{content:"";position:absolute;inset:0 auto 0 0;width:7px;border-radius:22px 0 0 22px;background:linear-gradient(var(--orange),var(--red))}.card[hidden]{display:none}.card-top{display:flex;align-items:start;justify-content:space-between;gap:12px}.card h3{margin:9px 0 11px;font-size:1.35rem;line-height:1.36}.date{white-space:nowrap;color:var(--muted);font-size:.86rem}.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:4px 9px;border:1px solid currentColor;color:var(--copper)}.tag.release{color:var(--green)}.tag.security{color:var(--red)}.tag.experimental{color:var(--violet)}.tag.report{color:var(--blue)}.tag.breaking{color:var(--gold)}.fact{margin:14px 0}.impact{margin:14px 0;padding:13px 15px;border-left:4px solid var(--copper);border-radius:14px;background:#f1e0d1}.impact b{color:var(--rust)}details{margin-top:15px;padding-top:12px;border-top:1px dashed var(--line)}summary{cursor:pointer;color:var(--rust);font-weight:780}details ul{margin-bottom:0;padding-left:1.2rem}.source{display:inline-flex;margin-top:14px;font-weight:780}.matrix{overflow:auto;margin-top:14px}.matrix table{width:100%;border-collapse:collapse;font-size:.9rem}.matrix th,.matrix td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}.matrix th{color:var(--muted)}.timeline{position:relative;padding-left:32px}.timeline:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:var(--line)}.event{position:relative;margin-bottom:20px;padding:17px 20px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}.event:before{content:"";position:absolute;left:-29px;top:23px;width:12px;height:12px;border-radius:50%;background:var(--copper);box-shadow:0 0 0 5px var(--bg)}.event time{color:var(--copper);font-weight:860}.event p{margin:5px 0 0;color:var(--muted)}.status{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:#eee0d3}.status article{padding:15px;border-radius:14px;background:rgba(255,255,255,.48)}.status h3{margin:4px 0;font-size:1rem}.sources{columns:2;column-gap:40px;padding-left:1.2rem}.sources li{break-inside:avoid;margin-bottom:9px}.method{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}footer{padding:35px 0 60px;color:var(--muted);font-size:.9rem}.tiny{color:var(--muted);font-size:.81rem}
+    @media(max-width:760px){.wrap{width:min(100% - 20px,1180px)}.hero{margin-top:10px;padding:30px 22px;border-radius:22px}.briefs,.grid,.status{grid-template-columns:1fr}.card.priority{grid-column:span 1}.section{margin:38px 0}.section-head{align-items:start;flex-direction:column}.sources{columns:1}.card-top{display:block}.date{display:block;margin-top:7px}.toolbar{top:4px}.search{order:-1;flex-basis:100%}}
+    @media(prefers-color-scheme:dark){:root{--bg:#17100d;--paper:#211713;--ink:#f5e8de;--muted:#c7aa98;--line:#51372c;--rust:#ef9860;--shadow:0 18px 45px rgba(0,0,0,.3)}body{background:radial-gradient(circle at 8% 0,#5c2b17 0,transparent 25%),var(--bg)}code{background:#39261e}.impact{background:#312018}.status{background:#291b16}.status article{background:rgba(255,255,255,.04)}}
+    @media print{body{background:white;color:#111;font-size:10.5pt}.hero{color:#111;background:white;border:1px solid #999;box-shadow:none}.hero .deck,.stamp{color:#333}.hero:after,.toolbar{display:none}.section{margin:28px 0}.brief,.card,.event,.status,.method{background:white;box-shadow:none;break-inside:avoid}.grid{display:block}.card{margin-bottom:12px}.sources{columns:2}details>*{display:block!important}a{color:#111;text-decoration:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap hero">
+    <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#ee975d" stroke-width="6"/><path d="M32 3v12M32 49v12M3 32h12M49 32h12M11.5 11.5l8.5 8.5M44 44l8.5 8.5M52.5 11.5L44 20M20 44l-8.5 8.5" stroke="#fff2e8" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="10" fill="#ee975d"/></svg>Rust Weekly Signal · 中文版</div>
+    <h1>Rust 热点周报</h1>
+    <p class="deck">Nightly 默认开启保守的双线程并行前端，为未来稳定化收集真实工作负载反馈；安全侧则聚焦 Windows WASI 沙箱、URL 递归、嵌入式无堆容器与后量子密码实现边界。</p>
+    <div class="meta"><span class="pill">本期日期 2026-11-23</span><span class="pill">覆盖 11-16 — 11-22</span><span class="pill">7 条精选动态</span><span class="pill">一手来源优先</span></div>
+    <p class="stamp">检索时间：2026-11-23 08:51（中国标准时间） · 事件日期按官方发布、公告签发或项目变更日期标注</p>
+  </header>
+
+  <main class="wrap">
+    <nav class="toolbar" aria-label="内容筛选"><input id="search" class="search" type="search" placeholder="搜索标题、标签或正文…"><button class="active" data-filter="all">全部</button><button data-filter="compiler">编译器 / 语言</button><button data-filter="data">数据库</button><button data-filter="wasm">Wasm</button><button data-filter="security">安全</button><button data-filter="embedded">嵌入式</button><button id="toggleDetails">展开全部</button><button id="printBtn">打印 / PDF</button></nav>
+
+    <section class="section" aria-labelledby="summary-title">
+      <div class="section-head"><div><div class="eyebrow">Executive brief</div><h2 id="summary-title">3 条重点速览</h2></div><p class="note">按实际影响排序</p></div>
+      <div class="briefs">
+        <article class="brief"><div class="n">01</div><h3>Windows 上的 WASI 文件沙箱可被完全逃逸</h3><p>只要 guest 获得任意预打开目录，特制盘符组件就可能访问宿主进程权限范围内任意路径；Wasmtime 已发布多维护线修复。</p></article>
+        <article class="brief"><div class="n">02</div><h3>并行前端进入 nightly 默认测试阶段</h3><p>自 <code>nightly-2026-11-14</code> 起默认使用 2 个前端线程；stable 不变，官方要求重点报告崩溃与不可复现产物。</p></article>
+        <article class="brief"><div class="n">03</div><h3>安全更新覆盖常见基础依赖</h3><p><code>url</code>、<code>heapless</code>、Wasmtime GC 与两项后量子密码 crate 均需按调用面、feature 和平台核对。</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="hot-title">
+      <div class="section-head"><div><div class="eyebrow">Priority desk</div><h2 id="hot-title">热点卡片</h2></div><p class="note">正式发布、nightly 实验和安全公告分开标注</p></div>
+      <div class="grid" id="cards">
+        <article class="card priority" data-cat="security wasm" data-search="wasmtime wasi windows filesystem sandbox escape drive prefix 50.0.3 49.0.7 48.0.10 36.0.22">
+          <div class="card-top"><div class="tags"><span class="tag security">High · CVSS 7.5</span><span class="tag">WASI</span><span class="tag">仅 Windows</span></div><time class="date">公告 2026-11-20</time></div>
+          <h3>1. wasmtime-wasi：盘符路径组件导致 Windows 文件系统沙箱完全逃逸</h3>
+          <p class="fact">Wasmtime 的两层路径解析对 <code>./C:foo</code> 含义不一致：上层把 <code>C:foo</code> 视为普通组件，Windows 层却把它解释为盘符相对路径，导致操作通过 ambient API 落到沙箱之外。WASIp1 <code>path_open</code>、WASIp2/WASIp3 <code>open-at</code> 及 stat、创建、删除、重命名、链接均可能受影响。</p>
+          <div class="impact"><b>为什么最重要：</b>Windows 宿主只要给 guest 任意预打开目录，guest 就可能读取宿主进程可读的任意文件；若该目录授予写权限，还可创建、覆盖和删除宿主可写路径。Linux、macOS 等无 Windows 盘符语义的平台不受此问题影响。</div>
+          <details><summary>修复版本与部署建议</summary><ul><li>升级到 <code>wasmtime-wasi 36.0.22</code>、<code>48.0.10</code>、<code>49.0.7</code> 或 <code>&gt;=50.0.3</code> 对应维护线。</li><li>检查锁文件中的 <code>wasmtime-wasi</code>，不要只看顶层 <code>wasmtime</code> 版本；不同组件可能未同步解析。</li><li>无法立即更新时，不要在 Windows 上向不可信 guest 预打开任何目录；仅设为只读只能降低写入影响，不能阻止越界读取。</li></ul></details>
+          <a class="source" href="https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-f2pq-268w-886c">项目安全公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0587.html">RustSec</a>
+        </article>
+
+        <article class="card priority" data-cat="compiler" data-search="rustc parallel frontend nightly jobs frontend compile performance reproducibility 2026-11-14">
+          <div class="card-top"><div class="tags"><span class="tag experimental">Nightly 实验</span><span class="tag">rustc</span><span class="tag breaking">非稳定能力</span></div><time class="date">公告 2026-11-16</time></div>
+          <h3>2. rustc 并行前端在 nightly 默认启用，为稳定化前收集真实反馈</h3>
+          <p class="fact">从 <code>nightly-2026-11-14</code> 起，类型检查、借用检查等编译器前端工作默认以 2 个线程运行。官方选择较保守线程数以暴露并发问题，同时控制内存增长；stable 仍默认使用顺序前端。</p>
+          <div class="impact"><b>官方测量：</b>单 crate、全量非增量基准中，8 线程对 check/clippy/debug/opt 的平均 wall time 分别改善 44.23%、41.76%、36.1%、27.88%；但在 8 核机器上检查 Cargo 整个 crate graph，仅从 36.7 秒降至 30.8 秒，约 15%。不能把单 crate 结果外推到所有 workspace。</div>
+          <div class="matrix"><table><thead><tr><th>线程</th><th>check</th><th>clippy</th><th>debug</th><th>opt</th></tr></thead><tbody><tr><td>2</td><td>-21.95%</td><td>-20.74%</td><td>-14.2%</td><td>-12.51%</td></tr><tr><td>4</td><td>-37.99%</td><td>-36.01%</td><td>-29.14%</td><td>-23.67%</td></tr><tr><td>8</td><td>-44.23%</td><td>-41.76%</td><td>-36.1%</td><td>-27.88%</td></tr></tbody></table></div>
+          <details><summary>测试与回退</summary><ul><li>提高线程数：<code>-Zunstable-options --jobs-frontend=8</code>；线程数越高通常占用更多内存，官方认为约 8 线程以上当前扩展性有限。</li><li>回退顺序前端：<code>-Zunstable-options --jobs-frontend=1</code>。</li><li>并行前端可能改变诊断顺序；部分不可复现二进制情形仍被视为待修 bug。CI 若要求确定性，应先对 nightly 做产物哈希与诊断快照回归。</li></ul></details>
+          <a class="source" href="https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/">Rust 官方公告 ↗</a>
+        </article>
+
+        <article class="card" data-cat="security" data-search="url crate blob origin nested recursion stack overflow 2.5.9 servo">
+          <div class="card-top"><div class="tags"><span class="tag security">进程终止</span><span class="tag">url 2.5.9</span><span class="tag">远端输入</span></div><time class="date">公告 2026-11-22</time></div>
+          <h3>3. url：嵌套 blob: URL 可让 <code>Url::origin()</code> 栈溢出并中止进程</h3>
+          <p class="fact"><code>url &lt;=2.5.8</code> 处理 <code>blob:</code> URL 时会把路径再次解析为 URL 并递归调用 <code>origin()</code>，且不限制内部 scheme。约 10,000 层前缀、50 KB 左右输入即可耗尽普通线程默认栈；栈溢出会中止整个进程，<code>catch_unwind()</code> 无法捕获。</p>
+          <div class="impact"><b>实际影响：</b>只有解析不可信 URL 后调用 <code>Url::origin()</code> 或 <code>url::quirks::origin()</code> 的路径受影响，但该 crate 常被浏览器组件、网关和 Web 工具间接使用。仅 <code>Url::parse()</code> 并不会单独触发此问题。</div>
+          <details><summary>升级与行为变化</summary><ul><li>升级到 <code>url &gt;=2.5.9</code>。</li><li>修复后只有内层 scheme 为 http、https 或 file 的 blob URL 继承 origin；其他内层 scheme 返回 opaque origin。依赖旧 tuple-origin 行为的测试需要更新。</li><li>通过 <code>cargo tree -i url</code> 找出间接依赖；输入长度限制可降风险，但不是根本修复。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0592.html">RustSec RUSTSEC-2026-0592 ↗</a>&nbsp; · &nbsp;<a href="https://github.com/servo/rust-url/pull/1186">修复 PR</a>
+        </article>
+
+        <article class="card" data-cat="security embedded" data-search="heapless 0.9.4 unsound use after free race deque indexmap spsc treiber embedded">
+          <div class="card-top"><div class="tags"><span class="tag security">Unsound · 9 项</span><span class="tag">heapless</span><span class="tag">嵌入式 / no_std</span></div><time class="date">公告 2026-11-19</time></div>
+          <h3>4. heapless 0.9.4 集中修复九项安全代码可达的不健全行为</h3>
+          <p class="fact">公告覆盖 <code>FindMutView::pop</code> use-after-free、SPSC 内存序错误、Treiber stack 竞争、<code>Deque::make_contiguous</code> 越界写、满容量 TryFrom 状态错误、IndexMap 不变量、panic-safe Drop 与 zeroize 路径。共同点是调用方即使只写安全 Rust，也可能进入 UB 或内存破坏。</p>
+          <div class="impact"><b>为什么重要：</b><code>heapless</code> 常出现在 MCU、实时系统和无分配协议栈，部分部署没有进程隔离或完整崩溃恢复。多项缺陷只在满容量、并发或 panic 等边界出现，常规 happy-path 测试不容易覆盖。</div>
+          <details><summary>升级建议</summary><ul><li>0.9 系列统一升级到 <code>heapless &gt;=0.9.4</code>；该版本于 11 月 18 日发布。</li><li>检查是否直接调用 Deque/IndexMap/SPSC/pool，或由嵌入式协议栈间接依赖；对固定容量恰好填满、并发交错和 Drop panic 添加回归测试。</li><li>如果受 MSRV 或 API 约束无法更新，不应只禁用其中一个功能来假定其余路径安全；九项公告涉及多个相互独立组件。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0577.html">panic-safe Drop 公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0580.html">Treiber race</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0581.html">Deque 越界写</a>
+        </article>
+
+        <article class="card" data-cat="security wasm" data-search="wasmtime gc stale heap base pointer guest host abort 50.0.2 49.0.6 48.0.9">
+          <div class="card-top"><div class="tags"><span class="tag security">Medium · CVSS 4.7</span><span class="tag">Wasm GC</span><span class="tag">DoS</span></div><time class="date">公告 2026-11-19</time></div>
+          <h3>5. Wasmtime GC 基址陈旧：guest 可触发宿主进程 abort</h3>
+          <p class="fact">当 module 只测试或 downcast 宿主函数返回的 GC 引用、自己不分配或访问 GC 字段时，编译器可能没有提前分配 GC heap。编译后代码随后复用初始空基址，把 GC 引用解释到宿主低 4 GiB 地址空间，通常命中未映射页并中止进程。</p>
+          <div class="impact"><b>风险边界：</b>guest 不能读取加载到的宿主数据，只能触发固定比较和进程终止；禁用 Wasm GC proposal，或不向 Wasm 暴露“分配并返回 GC 对象”的宿主函数时不受影响。</div>
+          <details><summary>修复分支</summary><ul><li>48.x 升级至 <code>&gt;=48.0.9</code>，49.x 至 <code>&gt;=49.0.6</code>，50.x 至 <code>&gt;=50.0.2</code>。</li><li>若同时运行 Windows WASI，不要停在 50.0.2；上一条沙箱逃逸要求 50.x 至少 50.0.3。</li><li>核对 GC feature、宿主导入函数和不可信 guest 来源，再决定紧急程度。</li></ul></details>
+          <a class="source" href="https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-43j2-gcp4-m22g">项目安全公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0568.html">RustSec</a>
+        </article>
+
+        <article class="card" data-cat="security" data-search="pqcrypto mlkem mldsa fips 203 204 avx2 post quantum no fix unmaintained">
+          <div class="card-top"><div class="tags"><span class="tag security">密码学一致性</span><span class="tag">ML-KEM / ML-DSA</span><span class="tag breaking">无修复版本</span></div><time class="date">公告 2026-11-20</time></div>
+          <h3>6. pqcrypto ML-KEM / ML-DSA 与 FIPS 标准不一致，项目无修复版预期</h3>
+          <p class="fact"><code>pqcrypto-mlkem &lt;=0.1.1</code> 未执行 FIPS 203 要求的封装密钥模数检查与解封装私钥哈希检查；<code>pqcrypto-mldsa &lt;=0.1.2</code> 的默认 AVX2 verifier 在 x86_64 非 Windows 平台可接受部分不合规签名，也会拒绝特定合法签名。</p>
+          <div class="impact"><b>实际影响：</b>ML-KEM 问题没有直接泄露密钥，但会让实现对“哪些 key 有效”与合规实现产生分歧；ML-DSA 构造被接受的越界签名需要私钥，但跨实现验证结果会不一致。两 crate 已被标为 unmaintained。</div>
+          <details><summary>迁移建议</summary><ul><li>没有官方修复版本预期；优先迁移到维护中的 <code>ml-kem</code> 与 <code>ml-dsa</code> crate，并使用 FIPS/Wycheproof 向量做互操作验证。</li><li>ML-DSA 暂时关闭默认 <code>avx2</code> feature 可避开已知受影响路径，但不能解决项目无人维护问题。</li><li>迁移会影响类型、序列化格式、feature 与性能，必须在协议双方共同验证，不能只替换依赖版本。</li></ul></details>
+          <a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0585.html">ML-KEM 公告 ↗</a>&nbsp; · &nbsp;<a href="https://rustsec.org/advisories/RUSTSEC-2026-0586.html">ML-DSA 公告</a>
+        </article>
+
+        <article class="card" data-cat="data" data-search="sqlx 0.9.1 postgres mysql sqlite pool tls ipv6 sni prepared statements release">
+          <div class="card-top"><div class="tags"><span class="tag release">正式发布</span><span class="tag">SQLx 0.9.1</span><span class="tag">数据库后端</span></div><time class="date">发布 2026-11-17</time></div>
+          <h3>7. SQLx 0.9.1 修复连接池 CPU spin、PostgreSQL 泄漏与多项协议边界</h3>
+          <p class="fact">维护版新增 SQLite thread stack size、MySQL TLS SNI override、AWS-LC native roots 等能力；修复连接池 <code>num_idle</code> 下溢导致 maintenance CPU spin、禁用 statement cache 时 PostgreSQL 内存泄漏、Rustls flush 等待错误、MySQL 恶意服务器报文解析、IPv6 URL/SNI 处理，以及多个日期、事务和预处理语句边界。</p>
+          <div class="impact"><b>为什么值得关注：</b>这不是 0.9 主版本迁移，而是 0.9.0 用户的密集修复版；对常驻服务，连接池忙循环、内存泄漏和异常数据库报文属于运维风险。SQLx 0.9 周期的 MSRV 为 Rust 1.94。</div>
+          <details><summary>兼容性提醒</summary><ul><li><code>PGHOSTADDR</code> 不再被当作 <code>host</code> 的简单别名：它绕过 DNS，但 TLS SNI 仍使用 host；官方将其视为与 libpq 对齐的 bugfix，但可能改变连接行为。</li><li>新增 migration 文件名格式校验，非标准 <code>.sql</code> 文件会报错；先检查历史迁移文件。</li><li>如果仍在 SQLx 0.8，不要把 0.9.1 当作无风险补丁：0.9.0 本身包含 MSRV、feature、SQLite 安全性和 API 破坏性变化。</li></ul></details>
+          <a class="source" href="https://github.com/transact-rs/sqlx/blob/main/CHANGELOG.md#091---2026-11-17">SQLx 官方 Changelog ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="timeline-title">
+      <div class="section-head"><div><div class="eyebrow">Chronology</div><h2 id="timeline-title">事件时间线</h2></div><p class="note">按正式发布或公告签发日期</p></div>
+      <div class="timeline">
+        <article class="event"><time>11 月 16 日</time><p>Rust 编译器团队公告 nightly 默认开启双线程并行前端；Wasmtime 发布 GC 基址安全公告。</p></article>
+        <article class="event"><time>11 月 17 日</time><p>SQLx 0.9.1 Changelog 定版，集中修复连接池、数据库协议与 TLS/IPv6 边界。</p></article>
+        <article class="event"><time>11 月 18–19 日</time><p>heapless 0.9.4 发布，随后 RustSec 集中签发九项不健全行为公告；Wasmtime GC 公告进入 RustSec。</p></article>
+        <article class="event"><time>11 月 20 日</time><p>Windows WASI 文件沙箱逃逸，以及 pqcrypto ML-KEM/ML-DSA 标准一致性公告签发。</p></article>
+        <article class="event"><time>11 月 22 日</time><p>url crate 嵌套 blob: origin 栈溢出公告签发。</p></article>
+      </div>
+    </section>
+
+    <section class="section status" aria-labelledby="status-title">
+      <article><div class="eyebrow">Stable channel</div><h3 id="status-title">本周无新 stable Rust / Cargo</h3><p class="tiny">编译器主线新闻是 nightly 默认实验；Rust 1.100.0 属于上期覆盖，不重复列入当周新消息。</p></article>
+      <article><div class="eyebrow">Ecosystem check</div><h3>Tokio / Axum / Serde / SeaORM</h3><p class="tiny">11 月 16 日至 22 日未发现足以压过上述内容的重要正式发布；SQLx 0.9.1 是本期后端生态重点。</p></article>
+      <article><div class="eyebrow">Editorial count</div><h3>7 条主榜，素材相对集中</h3><p class="tiny">本期构成为编辑整理，不代表漏洞趋势、项目排名、市场份额或量化热度。</p></article>
+    </section>
+
+    <section class="section" aria-labelledby="sources-title">
+      <div class="section-head"><div><div class="eyebrow">Primary sources</div><h2 id="sources-title">来源区</h2></div><p class="note">关键事实均回到官方公告、仓库或 RustSec</p></div>
+      <ol class="sources">
+        <li><a href="https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/">Rust Blog · nightly 并行前端</a></li>
+        <li><a href="https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-f2pq-268w-886c">Wasmtime Windows WASI 沙箱逃逸</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0587.html">RUSTSEC-2026-0587 · wasmtime-wasi</a></li>
+        <li><a href="https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-43j2-gcp4-m22g">Wasmtime GC 基址公告</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0568.html">RUSTSEC-2026-0568 · wasmtime</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0592.html">RUSTSEC-2026-0592 · url</a></li>
+        <li><a href="https://github.com/servo/rust-url/pull/1186">rust-url #1186 修复 PR</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0574.html">RUSTSEC-2026-0574 · heapless UAF</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0575.html">RUSTSEC-2026-0575 · SPSC ordering</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0576.html">RUSTSEC-2026-0576 · IndexMap</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0577.html">RUSTSEC-2026-0577 · panic-safe Drop</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0578.html">RUSTSEC-2026-0578 · zeroize</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0579.html">RUSTSEC-2026-0579 · Deque TryFrom</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0580.html">RUSTSEC-2026-0580 · Treiber race</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0581.html">RUSTSEC-2026-0581 · Deque contiguous</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0582.html">RUSTSEC-2026-0582 · IndexMap capacity</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0585.html">RUSTSEC-2026-0585 · ML-KEM</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0586.html">RUSTSEC-2026-0586 · ML-DSA</a></li>
+        <li><a href="https://github.com/transact-rs/sqlx/blob/main/CHANGELOG.md#091---2026-11-17">SQLx 0.9.1 Changelog</a></li>
+      </ol>
+      <div class="method"><b>资料完整性提示：</b>主体覆盖 2026-11-16 至 2026-11-22，检索截至 2026-11-23 08:51（中国标准时间）。优先使用 Rust 官方博客、项目官方安全公告/Changelog 与 RustSec；社区页面仅用于发现候选。本周可核实的重要素材少于上周，因此只保留 7 个主题，没有把 Rust 1.100.0、SeaORM 2.0.4 等较早发布重复写成当周新闻。并行前端性能数据来自官方基准，正文保留了单 crate 与完整 crate graph 的范围差异；所有升级建议都需结合直接/间接依赖、启用 feature、MSRV、目标系统与主版本迁移风险验证。</div>
+    </section>
+  </main>
+
+  <footer class="wrap">Rust 热点周报 · 2026-11-23<br><span class="tiny">本页“7 条精选”与分类计数仅为编辑整理，不代表市场份额、漏洞趋势、项目排名或量化热度。</span></footer>
+  <script>
+    const cards=[...document.querySelectorAll('.card[data-cat]')],filters=[...document.querySelectorAll('[data-filter]')],search=document.getElementById('search');let active='all';
+    function refresh(){const q=search.value.trim().toLowerCase();cards.forEach(c=>{const byCat=active==='all'||c.dataset.cat.split(' ').includes(active);const hay=(c.dataset.search+' '+c.textContent).toLowerCase();c.hidden=!(byCat&&(!q||hay.includes(q)));});}
+    filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;refresh();}));search.addEventListener('input',refresh);
+    let opened=false;document.getElementById('toggleDetails').addEventListener('click',e=>{opened=!opened;document.querySelectorAll('details').forEach(d=>d.open=opened);e.currentTarget.textContent=opened?'收起全部':'展开全部';});document.getElementById('printBtn').addEventListener('click',()=>window.print());
+  </script>
+</body>
+</html>
