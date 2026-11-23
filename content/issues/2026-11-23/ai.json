@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "column": "ai",
+  "date": "2026-11-23",
+  "title": "AI 可视化周报｜2026-11-23",
+  "summary": "原文精选 12 条动态，覆盖前沿模型与工具调用、Agent 工具按需加载及工作区隔离、开放权重与推理部署，以及 AI 科研和安全治理。",
+  "coverage": "2026-11-16 至 2026-11-22；期刊日期 2026-11-23。检索截至 2026-11-23 09:01（Asia/Shanghai）。",
+  "provenance": "原始对话交付与持久文件库的文件名、大小和 SHA-256 一致。保留正式发布与预览、不同地区和计费条件、开放权重与完整开放训练流程的区别；厂商研究及内部观测不视为独立复现，公告日期不等于政策生效日期。 归档按字节保留原件，核验 SHA-256、HTML 完整性、静态脚本和外链。来源链接摘自原文；未重新逐条核验新闻事实，也未复现项目或模型评测。站点导览不替代原文。",
+  "original": {
+    "path": "ai-weekly-2026-11-23.html",
+    "sha256": "f4143f1e7b6bb45d0035bb65ecde6087c66aa09456d4e218c637cdafeda1ee2a"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "OpenAI 发布公告",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      "id": "source-2",
+      "title": "Astra 模型文档",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    },
+    {
+      "id": "source-3",
+      "title": "Sol 模型文档",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+    },
+    {
+      "id": "source-4",
+      "title": "Qwen 官方发布",
+      "url": "https://qwen.ai/blog/qwen4-max"
+    },
+    {
+      "id": "source-5",
+      "title": "阿里云百炼模型文档",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen4-max"
+    },
+    {
+      "id": "source-6",
+      "title": "Google 官方说明与代码",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    },
+    {
+      "id": "source-7",
+      "title": "Gemini API 公告",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+    },
+    {
+      "id": "source-8",
+      "title": "Project Genie 与限制",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+    },
+    {
+      "id": "source-9",
+      "title": "模型与价格",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
+    },
+    {
+      "id": "source-10",
+      "title": "会话与待机指南",
+      "url": "https://developers.openai.com/api/docs/guides/live-conversations"
+    },
+    {
+      "id": "source-11",
+      "title": "Qwen Code 官方周更",
+      "url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-19/"
+    },
+    {
+      "id": "source-12",
+      "title": "Hugging Face 官方模型卡",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "source-13",
+      "title": "vLLM 0.34.0 Release",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
+    },
+    {
+      "id": "source-14",
+      "title": "OpenAI 研究报告与方法",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+    },
+    {
+      "id": "source-15",
+      "title": "Anthropic 说明与预印本入口",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics"
+    },
+    {
+      "id": "source-16",
+      "title": "MiniMax Research 原文",
+      "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
+    },
+    {
+      "id": "source-17",
+      "title": "Anthropic CVD 更新",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    }
+  ]
+}
