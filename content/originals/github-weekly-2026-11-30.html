@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>GitHub 热门项目周报 · 2026-11-30</title>
+  <style>
+    :root{--bg:#071018;--panel:#0d1823;--panel2:#111f2c;--ink:#eef7ff;--muted:#91a7b8;--line:#203647;--cyan:#40e0d0;--blue:#69a7ff;--amber:#ffc76d;--pink:#ff7db6;--good:#79e5a7;--shadow:0 18px 60px #0008}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% -10%,#163b52 0,transparent 34%),radial-gradient(circle at 0 22%,#182f41 0,transparent 30%),var(--bg);color:var(--ink);font:15px/1.65 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:#8dc2ff;text-underline-offset:3px}button,input,select{font:inherit}.shell{width:min(1180px,calc(100% - 32px));margin:auto}.hero{padding:72px 0 34px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:3%;top:28px;width:260px;height:260px;border:1px solid #5cf4dd22;border-radius:50%;box-shadow:0 0 0 40px #69a7ff08,0 0 0 80px #69a7ff06;pointer-events:none}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--cyan);font-weight:800;letter-spacing:.12em;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}h1{font-size:clamp(40px,7vw,82px);line-height:.98;letter-spacing:-.055em;margin:18px 0 20px;max-width:900px}.gradient{background:linear-gradient(90deg,#fff 0,#65ead8 45%,#70a8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.dek{max-width:810px;font-size:18px;color:#bdd0de}.meta-row,.tag-row,.controls,.source-row{display:flex;gap:10px;flex-wrap:wrap}.pill,.tag,.metric{border:1px solid var(--line);background:#102130aa;border-radius:999px;padding:6px 11px;color:#c8d7e3}.pill strong{color:#fff}.notice{border:1px solid #37566e;background:linear-gradient(135deg,#0f2230,#111c28);padding:18px 20px;border-radius:18px;margin:24px 0;color:#c8d7e3}.notice strong{color:var(--amber)}section{padding:26px 0}.section-head{display:flex;justify-content:space-between;gap:18px;align-items:end;margin-bottom:16px}.section-head h2{font-size:28px;margin:0;letter-spacing:-.03em}.section-head p{color:var(--muted);max-width:680px;margin:0}.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.highlight{border:1px solid var(--line);border-radius:22px;padding:22px;background:linear-gradient(155deg,#142638,#0b1722);box-shadow:var(--shadow);position:relative;overflow:hidden}.highlight .num{font:800 54px/1 ui-monospace,SFMono-Regular,Consolas,monospace;color:#ffffff12;position:absolute;right:14px;top:10px}.highlight h3{margin:18px 0 8px;font-size:21px}.highlight p{margin:0;color:#a9bccb}.highlight .icon{font-size:23px;color:var(--cyan)}.data-grid{display:grid;grid-template-columns:1.55fr .8fr;gap:14px}.panel{background:#0d1925cc;border:1px solid var(--line);border-radius:20px;padding:20px}.panel h3{margin:0 0 4px}.panel .sub{color:var(--muted);font-size:13px;margin-bottom:15px}.bars{display:grid;gap:11px}.bar-row{display:grid;grid-template-columns:minmax(135px,1fr) 3fr 64px;gap:10px;align-items:center}.bar-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#ccdae5}.track{height:10px;background:#172b39;border-radius:99px;overflow:hidden}.fill{height:100%;width:var(--w);border-radius:99px;background:linear-gradient(90deg,var(--cyan),var(--blue));box-shadow:0 0 14px #40e0d066}.bar-val{font-variant-numeric:tabular-nums;text-align:right;color:#fff}.donut-wrap{display:grid;place-items:center;min-height:260px}.donut{width:190px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--cyan) 0 40%,var(--blue) 40% 60%,var(--amber) 60% 70%,var(--pink) 70% 100%);display:grid;place-items:center;box-shadow:0 0 40px #40e0d022}.donut:after{content:"10\A项目";white-space:pre;text-align:center;display:grid;place-items:center;width:112px;aspect-ratio:1;border-radius:50%;background:var(--panel);font-weight:900;font-size:20px}.legend{display:grid;grid-template-columns:1fr 1fr;gap:7px;color:#bdd0dd;font-size:13px}.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.toolbar{position:sticky;top:8px;z-index:5;background:#0a1520e8;backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:18px;padding:12px;margin:12px 0 18px}.controls{align-items:center}.search{flex:1;min-width:230px}.search input,select{width:100%;color:var(--ink);background:#0b1722;border:1px solid #294154;border-radius:12px;padding:10px 12px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid #294154;background:#10202d;color:#b9cad6;border-radius:999px;padding:7px 12px;cursor:pointer}.filter.active,.filter:hover{background:#1a4450;color:#fff;border-color:#45c9bb}.sort{width:180px}.count{font-size:13px;color:var(--muted);margin-left:auto}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:linear-gradient(160deg,#101f2c,#0b1620 78%);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;min-height:355px;box-shadow:0 12px 38px #0004}.card.hidden{display:none}.card-top{display:flex;gap:12px;justify-content:space-between}.rank{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#193243;color:var(--cyan);font:800 14px/1 ui-monospace,monospace;flex:0 0 auto}.repo{flex:1;min-width:0}.repo h3{font-size:19px;line-height:1.25;margin:0;word-break:break-word}.repo h3 a{color:#fff;text-decoration:none}.repo h3 a:hover{color:var(--cyan)}.kicker{margin-top:6px;color:#9cb1c1}.tag{padding:3px 9px;font-size:12px}.tag.ai{border-color:#2a8078;color:#76e9d8}.tag.dev{border-color:#3e65a2;color:#9cc5ff}.tag.infra{border-color:#9a7136;color:#ffd388}.tag.app{border-color:#884e78;color:#ffaed4}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.metric{border-radius:13px;padding:10px;background:#0a1620}.metric small{display:block;color:#7f96a8}.metric strong{display:block;font-size:17px;margin-top:2px}.metric.missing strong{color:#7d91a0;font-size:14px}.one-line{margin:2px 0 13px;color:#d9e6ef}.fact-line{border-left:2px solid #31546b;padding-left:10px;color:#a9bdcb;margin:7px 0}.label{font-weight:800;color:#7ee4d5;font-size:12px}.label.claim{color:#ffc977}.label.editor{color:#ff9ec8}.details{margin-top:auto;border-top:1px solid #1d3342;padding-top:12px}details summary{cursor:pointer;color:#dbe9f2;font-weight:800;list-style:none}details summary::-webkit-details-marker{display:none}details summary:after{content:"＋";float:right;color:var(--cyan)}details[open] summary:after{content:"－"}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}.detail-grid h4{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#7791a4;margin:0 0 3px}.detail-grid p{margin:0;color:#c2d1dc}.sources{margin-top:13px;background:#08131c;border-radius:12px;padding:10px 12px}.sources strong{display:block;font-size:12px;color:#7992a4;margin-bottom:5px}.source-row a{font-size:12px}.observations{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.observation{border-top:2px solid var(--cyan);background:#0e1d29;padding:18px;border-radius:0 0 16px 16px}.observation h3{margin:0 0 8px}.observation p{color:#afc1cf;margin:0}.method{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.method div{border:1px solid var(--line);border-radius:16px;padding:16px;background:#0d1923}.method strong{display:block;color:#fff}.method span{color:var(--muted)}footer{padding:34px 0 60px;color:#849aab;border-top:1px solid var(--line);margin-top:32px}.empty{display:none;padding:30px;text-align:center;border:1px dashed #345063;border-radius:18px;color:var(--muted)}
+    @media(max-width:860px){.highlights,.observations,.method{grid-template-columns:1fr}.data-grid,.cards{grid-template-columns:1fr}.hero{padding-top:46px}.hero:after{opacity:.35}.bar-row{grid-template-columns:125px 1fr 55px}.toolbar{position:static}.sort{width:100%}.count{margin-left:0}}
+    @media(max-width:540px){.shell{width:min(100% - 22px,1180px)}h1{font-size:42px}.metrics{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr}.bar-name{font-size:12px}.bar-row{grid-template-columns:100px 1fr 50px}.highlight,.card,.panel{padding:16px}}
+    @media print{body{background:#fff;color:#111}.hero{padding:24px 0}.gradient{color:#111}.hero:after,.toolbar{display:none}.panel,.card,.highlight,.observation,.method div{background:#fff;color:#111;box-shadow:none;border-color:#bbb;break-inside:avoid}.repo h3 a,.panel h3,.highlight h3,.detail-grid p,.one-line{color:#111}.dek,.kicker,.fact-line,.observation p,.section-head p{color:#444}.cards{grid-template-columns:1fr}.card{min-height:0}details{display:block}details>*{display:block}.sources{background:#eee}.data-grid{grid-template-columns:1fr 1fr}a{color:#145aa3}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="shell">
+      <div class="eyebrow"><span class="dot"></span> EDITORIAL RADAR · WEEK 48</div>
+      <h1><span class="gradient">GitHub 热门项目周报</span><br>2026 · 11 · 30</h1>
+      <p class="dek">观察窗为 2026-11-23 至 2026-11-29（北京时间）。从 GitHub Trending 周榜快照出发，以官方日榜补充，再回到仓库、README、Releases 与许可证逐项核验。</p>
+      <div class="meta-row">
+        <span class="pill"><strong>10</strong> 个编辑精选</span><span class="pill"><strong>8</strong> 个有周增量</span><span class="pill"><strong>3</strong> 个重点推荐</span><span class="pill">检索日 <strong>2026-11-30</strong></span>
+      </div>
+      <div class="notice"><strong>数据完整性说明</strong>　GitHub 官方周榜页面本次未直接返回完整可复核列表；周榜顺序与“本周新增 Star”来自 2026-11-29 06:58 UTC 保存的 15 项快照，故不是 11 月 30 日完整实时周榜。11 月 30 日 GitHub 官方日榜可读取。所有指标按来源与采集日分开呈现；未取得的周增量明确标为“未取得”。</div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section>
+      <div class="section-head"><div><div class="eyebrow">TOP PICKS</div><h2>本期最值得关注的 3 个项目</h2></div><p>这是编辑顺序，不是 GitHub 官方榜单名次；推荐依据是近期变更的可用性、问题价值与试用门槛，而不是单看 Star。</p></div>
+      <div class="highlights">
+        <article class="highlight"><span class="num">01</span><span class="icon">◈</span><h3>n8n-io/nod</h3><p>新面孔里最完整的“本机 Agent”叙事：周榜第 4、周增 1,695，11 月 26 日 v0.9.8 又补上消息渠道、桌面交付和调试能力。适合在隔离账号中做小范围任务实验。</p></article>
+        <article class="highlight"><span class="num">02</span><span class="icon">⌁</span><h3>kajisho5/ffmpeg-skill</h3><p>不是演示型提示词集合，而是持续把音视频操作做成可拒绝非法参数、可追踪输出的 CLI 技能；11 月 29 日发布 v4.35.0，周增 3,065。</p></article>
+        <article class="highlight"><span class="num">03</span><span class="icon">▦</span><h3>dream-num/univer</h3><p>成熟项目因 v1.6.2 再度值得看：扩展工作表保护、协作权限和 Excel 互操作修复。对嵌入式表格/文档产品团队，比“又一个 AI Demo”更有落地价值。</p></article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><div><div class="eyebrow">MEASURED, NOT MODELED</div><h2>本期可核验的横向数据</h2></div><p>左图只比较周榜快照明确给出的近七日新增 Star；右图是本期 10 个入选项目的编辑分类，不代表 GitHub 全站分布。</p></div>
+      <div class="data-grid">
+        <div class="panel"><h3>周榜入选项目 · 近七日新增 Star</h3><div class="sub">来源：周榜快照（2026-11-29 06:58 UTC）；最大值 3,065，不做日增外推。</div>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-name">ffmpeg-skill</span><div class="track"><div class="fill" style="--w:100%"></div></div><span class="bar-val">3,065</span></div>
+            <div class="bar-row"><span class="bar-name">stitch-skills</span><div class="track"><div class="fill" style="--w:84.4%"></div></div><span class="bar-val">2,587</span></div>
+            <div class="bar-row"><span class="bar-name">open-code-review</span><div class="track"><div class="fill" style="--w:69.1%"></div></div><span class="bar-val">2,117</span></div>
+            <div class="bar-row"><span class="bar-name">astryx</span><div class="track"><div class="fill" style="--w:66.6%"></div></div><span class="bar-val">2,042</span></div>
+            <div class="bar-row"><span class="bar-name">nod</span><div class="track"><div class="fill" style="--w:55.3%"></div></div><span class="bar-val">1,695</span></div>
+            <div class="bar-row"><span class="bar-name">sure</span><div class="track"><div class="fill" style="--w:41.9%"></div></div><span class="bar-val">1,285</span></div>
+            <div class="bar-row"><span class="bar-name">obsidian-skills</span><div class="track"><div class="fill" style="--w:38.5%"></div></div><span class="bar-val">1,179</span></div>
+            <div class="bar-row"><span class="bar-name">univer</span><div class="track"><div class="fill" style="--w:37.9%"></div></div><span class="bar-val">1,163</span></div>
+          </div>
+        </div>
+        <div class="panel"><h3>编辑分类分布</h3><div class="sub">一项目一主分类：AI/Agent 4、开发工具 2、基础设施 1、数据与应用 3。</div><div class="donut-wrap"><div class="donut"></div></div><div class="legend"><span><i style="background:var(--cyan)"></i>AI / Agent · 4</span><span><i style="background:var(--blue)"></i>开发工具 · 2</span><span><i style="background:var(--amber)"></i>基础设施 · 1</span><span><i style="background:var(--pink)"></i>数据与应用 · 3</span></div></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head"><div><div class="eyebrow">EDITOR'S SELECTION</div><h2>10 个值得了解的项目</h2></div><p>卡片序号是编辑精选顺序；“周榜 #N”才是快照中的官方榜单顺序。展开卡片可查看场景、限制与逐条来源。</p></div>
+      <div class="toolbar"><div class="controls"><label class="search"><input id="search" type="search" placeholder="搜索仓库、用途、技术栈…" aria-label="搜索项目"></label><div class="filters" role="group" aria-label="分类筛选"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="ai">AI / Agent</button><button class="filter" data-filter="dev">开发工具</button><button class="filter" data-filter="infra">基础设施</button><button class="filter" data-filter="app">数据与应用</button></div><label class="sort"><select id="sort" aria-label="排序"><option value="rank">编辑顺序</option><option value="weekly">周新增 Star</option><option value="total">累计 Star</option></select></label><span class="count" id="count">10 / 10</span></div></div>
+      <div class="cards" id="cards">
+
+        <article class="card" data-category="ai" data-rank="1" data-weekly="1695" data-total="5000" data-search="n8n nod agent 本机 个人助理 typescript electron docker telegram whatsapp">
+          <div class="card-top"><span class="rank">01</span><div class="repo"><h3><a href="https://github.com/n8n-io/nod">n8n-io/nod</a></h3><div class="kicker">本机运行、可接管浏览器与应用的个人 Agent</div></div><span class="tag ai">AI / Agent</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star</small><strong>5.0k</strong></div><div class="metric"><small>周榜新增</small><strong>+1,695</strong></div><div class="metric"><small>周榜顺序</small><strong>#4</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> 任务在用户机器上执行，可连接模型、Telegram/WhatsApp 与应用；仓库标注 Apache-2.0。</p>
+          <p class="fact-line"><span class="label claim">项目方宣称</span> 会在未明确授权的动作前询问，并保留执行记录。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 适合先用测试账号、低权限凭据和低风险任务验证，不应把“会询问”等同于安全保证。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>把跨网站、跨消息渠道的个人事务自动化放到本机执行。</p></div><div><h4>主要场景</h4><p>发票追踪、会前准备、取消订阅、定时结果推送。</p></div><div><h4>近期变化</h4><p>v0.9.8 · 2026-11-26：Telegram/WhatsApp 定时结果、渠道验证、桌面交付、调试 traces 与内存修复。</p></div><div><h4>技术与许可</h4><p>TypeScript、Electron、Node.js、Docker；Apache-2.0。</p></div><div><h4>适合谁</h4><p>愿意隔离权限、观察执行日志的自动化开发者与早期用户。</p></div><div><h4>限制</h4><p>研究预览；电脑关闭时计划任务不运行；会调用外部模型与连接服务，模型判断可能出错。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/n8n-io/nod">仓库/README</a><a href="https://github.com/n8n-io/nod/releases/tag/v0.9.8">v0.9.8</a><a href="https://github.com/n8n-io/nod/blob/main/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="dev" data-rank="2" data-weekly="3065" data-total="12400" data-search="kajisho5 ffmpeg skill 音视频 python cli audio pan">
+          <div class="card-top"><span class="rank">02</span><div class="repo"><h3><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a></h3><div class="kicker">把常见 FFmpeg 工作流封装成 Agent 可调用的 CLI 技能</div></div><span class="tag dev">开发工具</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star</small><strong>12.4k</strong></div><div class="metric"><small>周榜新增</small><strong>+3,065</strong></div><div class="metric"><small>周榜顺序</small><strong>#15</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> 周榜入选项目中周增量最高；v4.35.0 于 11 月 29 日发布。</p>
+          <p class="fact-line"><span class="label claim">项目方宣称</span> 新增声像与 pan-law 控制，并对超范围、声道冲突等输入明确拒绝。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 对可重复的媒体流水线很实用，但仍应检查实际生成命令、编解码器许可与输出质量。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>减少 Agent 操作 FFmpeg 时的参数拼装、校验和结果追踪成本。</p></div><div><h4>主要场景</h4><p>转码、剪辑、字幕、响度处理、音频混合与批量媒体处理。</p></div><div><h4>近期变化</h4><p>v4.35.0 · 2026-11-29：音频 panning 与 pan-law；同日 v4.34.0 加入随时间变化的裁剪路径。</p></div><div><h4>技术与许可</h4><p>Python、FFmpeg、CLI；MIT。</p></div><div><h4>适合谁</h4><p>内容流水线、媒体自动化与需要可审阅命令的 Agent 工具作者。</p></div><div><h4>限制</h4><p>需要本机 FFmpeg；硬件加速、滤镜可用性和输出速度依系统环境而异。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/kajisho5/ffmpeg-skill">仓库/README</a><a href="https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.35.0">v4.35.0</a><a href="https://github.com/kajisho5/ffmpeg-skill/blob/main/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="app" data-rank="3" data-weekly="1163" data-total="32100" data-search="dream-num univer spreadsheet document slides typescript canvas 数据 表格 文档">
+          <div class="card-top"><span class="rank">03</span><div class="repo"><h3><a href="https://github.com/dream-num/univer">dream-num/univer</a></h3><div class="kicker">可嵌入的表格、文档与演示组件体系</div></div><span class="tag app">数据与应用</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star</small><strong>32.1k</strong></div><div class="metric"><small>周榜新增</small><strong>+1,163</strong></div><div class="metric"><small>周榜顺序</small><strong>#14</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> v1.6.2 扩大工作表/区域保护范围，并修复 Excel 粘贴、排序和浮动表分页。</p>
+          <p class="fact-line"><span class="label claim">项目方说明</span> 协作版会在工作簿打开前取得权限，并在角色变化时刷新。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 对“在自己的 SaaS 中嵌入 Office 能力”的团队，权限边界与互操作改进比 Star 更关键。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>在 Web 应用中嵌入电子表格、文档、幻灯片和协同编辑能力。</p></div><div><h4>主要场景</h4><p>低代码平台、报表系统、运营后台与在线办公产品。</p></div><div><h4>近期变化</h4><p>v1.6.2 · 2026-11-25：保护覆盖格式、过滤、验证、超链接与绘图；协作权限刷新；多项兼容性修复。</p></div><div><h4>技术与许可</h4><p>TypeScript、Canvas、Vue/React 集成；Apache-2.0。</p></div><div><h4>适合谁</h4><p>需要嵌入式办公组件、愿意评估社区版/Pro 边界的产品团队。</p></div><div><h4>限制</h4><p>协作权限与部分 Bases 能力属于 Pro；复杂工作簿需自行做性能和格式兼容测试。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/dream-num/univer">仓库/README</a><a href="https://github.com/dream-num/univer/releases/tag/v1.6.2">v1.6.2</a><a href="https://github.com/dream-num/univer/blob/dev/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="ai" data-rank="4" data-weekly="2117" data-total="57100" data-search="alibaba open code review go ai code review github pull request">
+          <div class="card-top"><span class="rank">04</span><div class="repo"><h3><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></h3><div class="kicker">面向代码仓库与 PR 的 AI 代码审查工具</div></div><span class="tag ai">AI / Agent</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star</small><strong>57.1k</strong></div><div class="metric"><small>周榜新增</small><strong>+2,117</strong></div><div class="metric"><small>周榜顺序</small><strong>#5</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> v1.14.4 于 11 月 26 日发布，加入从固定快照审查 GitHub PR、越南语与会话重试报告持久化。</p>
+          <p class="fact-line"><span class="label claim">项目方定位</span> 自动发现代码问题并生成审查反馈。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 可作为人工审查的前置筛选，不应把模型反馈当作漏洞审计或合并许可。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>把重复性的 diff 浏览、规则检查和评审摘要自动化。</p></div><div><h4>主要场景</h4><p>CI/PR 门禁前提示、代码质量巡检、多语言仓库审查。</p></div><div><h4>近期变化</h4><p>v1.14.4 · 2026-11-26：固定快照 PR 审查、C/C++ 测试与基准白名单、二进制匹配修复、llm.url 校验。</p></div><div><h4>技术与许可</h4><p>Go、LLM、GitHub 集成；Apache-2.0。</p></div><div><h4>适合谁</h4><p>希望在现有评审流程中增加可配置 AI 辅助的团队。</p></div><div><h4>限制</h4><p>误报/漏报取决于模型、上下文与规则；发送到外部模型前应确认代码保密策略。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/alibaba/open-code-review">仓库/README</a><a href="https://github.com/alibaba/open-code-review/releases/tag/v1.14.4">v1.14.4</a><a href="https://github.com/alibaba/open-code-review/blob/main/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="ai" data-rank="5" data-weekly="2587" data-total="14211" data-search="google stitch skills agent design ui typescript mcp codex gemini claude">
+          <div class="card-top"><span class="rank">05</span><div class="repo"><h3><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></h3><div class="kicker">让编码 Agent 调用 Stitch 的设计与前端技能库</div></div><span class="tag ai">AI / Agent</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star · 日榜</small><strong>14,211</strong></div><div class="metric"><small>周榜新增</small><strong>+2,587</strong></div><div class="metric"><small>今日新增</small><strong>+329</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> 周榜快照 #2；11 月 30 日官方日榜仍在榜，累计 14,211、今日新增 329。</p>
+          <p class="fact-line"><span class="label claim">项目方定位</span> 依 Agent Skills 开放标准兼容多种编码 Agent，并与 Stitch MCP 协作。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 热度很强，但最新 GitHub Release 仍是 5 月 v1.0；本周不能据此宣称有新版本发布。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>把设计生成、设计系统管理、静态 HTML 提取与上传流程变成可复用技能。</p></div><div><h4>主要场景</h4><p>代码转设计、UI 生成、设计系统提取、Stitch 项目自动化。</p></div><div><h4>近期变化</h4><p>本周仓库仍活跃（组织页显示 11 月 28 日更新）；未发现观察窗内的新 Release。</p></div><div><h4>技术与许可</h4><p>TypeScript、Agent Skills、MCP；Apache-2.0。</p></div><div><h4>适合谁</h4><p>已使用 Stitch，或希望验证设计—代码往返流程的前端/设计工程团队。</p></div><div><h4>限制</h4><p>依赖 Stitch 服务与兼容 Agent；生成结果仍需人工校验可访问性、响应式和代码质量。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/google-labs-code/stitch-skills">仓库/README</a><a href="https://github.com/google-labs-code/stitch-skills/releases/tag/v1.0">最新 Release</a><a href="https://github.com/google-labs-code/stitch-skills/blob/main/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="infra" data-rank="6" data-weekly="-1" data-total="33841" data-search="nginx web server reverse proxy c infrastructure security ssl early data">
+          <div class="card-top"><span class="rank">06</span><div class="repo"><h3><a href="https://github.com/nginx/nginx">nginx/nginx</a></h3><div class="kicker">成熟 Web 服务器与反向代理的官方开源仓库</div></div><span class="tag infra">基础设施</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star · 日榜</small><strong>33,841</strong></div><div class="metric missing"><small>周榜新增</small><strong>未取得</strong></div><div class="metric"><small>今日新增</small><strong>+96</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> 11 月 30 日官方日榜项目；release-1.31.10 于 11 月 23 日发布。</p>
+          <p class="fact-line"><span class="label claim">项目方说明</span> 1.31.10 修复使用 ssl_early_data 时可能造成过量 CPU 消耗的 CVE-2026-132779。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 这是“成熟项目因安全更新重新值得关注”的典型；运维团队应对照自己的分支与发行版公告评估，而非仅因上榜升级。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>高并发 HTTP 服务、TLS 终止、反向代理、负载均衡与静态资源服务。</p></div><div><h4>主要场景</h4><p>边缘网关、网站入口、容器入口与内部服务代理。</p></div><div><h4>近期变化</h4><p>release-1.31.10 · 2026-11-23：修复 ssl_early_data 相关过量 CPU 漏洞。</p></div><div><h4>技术与许可</h4><p>C；two-clause BSD-like license。</p></div><div><h4>适合谁</h4><p>使用 NGINX mainline 或管理受影响 TLS 配置的基础设施团队。</p></div><div><h4>限制</h4><p>mainline 更新不等于所有下游发行版版本；升级前需核对模块、配置兼容和供应商补丁。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/nginx/nginx">仓库</a><a href="https://github.com/nginx/nginx/releases/tag/release-1.31.10">release-1.31.10</a><a href="https://github.com/nginx/nginx/blob/master/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="app" data-rank="7" data-weekly="1285" data-total="18400" data-search="we promise sure finance rails ruby postgres personal finance self hosted">
+          <div class="card-top"><span class="rank">07</span><div class="repo"><h3><a href="https://github.com/we-promise/sure">we-promise/sure</a></h3><div class="kicker">社区维护的自托管个人财务应用</div></div><span class="tag app">数据与应用</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star</small><strong>18.4k</strong></div><div class="metric"><small>周榜新增</small><strong>+1,285</strong></div><div class="metric"><small>周榜顺序</small><strong>#12</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> v2026.11.30-rc.1 于 11 月 28 日发布，是预发布而非稳定版。</p>
+          <p class="fact-line"><span class="label claim">项目方定位</span> 面向所有人的个人财务应用；仓库是已停止维护的 Maybe Finance 的社区分叉。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 财务数据敏感，试用前应优先验证备份、加密迁移、账户聚合权限与升级回滚。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>在自有部署中汇总账户、交易、预算、贷款与财务洞察。</p></div><div><h4>主要场景</h4><p>个人财务台账、账单导入、账户聚合和家庭预算。</p></div><div><h4>近期变化</h4><p>RC · 2026-11-28：分类建议、删除失败与死锁重试、AI 对话期间暂停后台任务、加密警告迁移链接等。</p></div><div><h4>技术与许可</h4><p>Ruby on Rails、PostgreSQL、Hotwire；AGPL-3.0。</p></div><div><h4>适合谁</h4><p>能自行运维、备份并理解金融连接器权限的自托管用户。</p></div><div><h4>限制</h4><p>本期是 RC；银行连接依地区/供应商；本报告未做安全审计，也不构成财务建议。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/we-promise/sure">仓库/README</a><a href="https://github.com/we-promise/sure/releases/tag/v2026.11.30-rc.1">RC Release</a><a href="https://github.com/we-promise/sure/blob/main/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="ai" data-rank="8" data-weekly="1179" data-total="54700" data-search="obsidian skills markdown bases json canvas cli headless agent shell knowledge">
+          <div class="card-top"><span class="rank">08</span><div class="repo"><h3><a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd/obsidian-skills</a></h3><div class="kicker">让 Agent 理解 Obsidian Markdown、Bases、Canvas 与 CLI</div></div><span class="tag ai">AI / Agent</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star</small><strong>54.7k</strong></div><div class="metric"><small>周榜新增</small><strong>+1,179</strong></div><div class="metric"><small>周榜顺序</small><strong>#13</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> 1.2.3 于 11 月 25 日发布，加入 Google Antigravity 插件清单；许可证为 MIT。</p>
+          <p class="fact-line"><span class="label claim">项目方定位</span> 支持任何兼容 Agent Skills 规范的 Agent，并覆盖 Headless、Defuddle 与 Knap。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> “知识库技能化”很实用，但让云端 Agent 接触真实 vault 前应先限定目录、同步副本和删除权限。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>给 Agent 明确的 Obsidian 文件格式、CLI 操作和批量内容生成方法。</p></div><div><h4>主要场景</h4><p>笔记生成、Bases 查询、Canvas 编辑、无头同步发布与网页清洗。</p></div><div><h4>近期变化</h4><p>1.2.3 · 2026-11-25：Antigravity 插件清单；1.2.2 同日加入官方 Claude 插件、Headless 首次同步确认等。</p></div><div><h4>技术与许可</h4><p>Shell、Markdown、JSON Canvas、Agent Skills；MIT。</p></div><div><h4>适合谁</h4><p>已在 Obsidian 管理知识、希望让 Agent 按开放格式协作的开发者。</p></div><div><h4>限制</h4><p>具体能力取决于宿主 Agent/CLI；云端运行涉及 vault 上传或同步，应评估数据驻留。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/obsidianmd/obsidian-skills">仓库/README</a><a href="https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.3">1.2.3</a><a href="https://github.com/obsidianmd/obsidian-skills/blob/main/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="dev" data-rank="9" data-weekly="2042" data-total="33700" data-search="meta astryx typescript native mobile web framework cli mcp ui">
+          <div class="card-top"><span class="rank">09</span><div class="repo"><h3><a href="https://github.com/meta/astryx">meta/astryx</a></h3><div class="kicker">以 Web 技术构建跨平台原生 UI 的工具链</div></div><span class="tag dev">开发工具</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star</small><strong>33.7k</strong></div><div class="metric"><small>周榜新增</small><strong>+2,042</strong></div><div class="metric"><small>周榜顺序</small><strong>#10</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> 周榜热度明显，但最新 v0.7.17 发布于 11 月 20 日，早于本期主观察窗。</p>
+          <p class="fact-line"><span class="label claim">项目方说明</span> v0.7.17 改进 UIKit 风格滑动动作、移动键盘可见性与焦点恢复。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 值得前端/跨端团队跟踪，但不应把“本周上榜”误写成“本周新版本”。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>用 TypeScript/组件化开发方式交付多端 UI，同时提供 CLI/MCP 辅助。</p></div><div><h4>主要场景</h4><p>跨平台应用、移动交互组件、设计系统与 Agent 辅助开发。</p></div><div><h4>近期变化</h4><p>v0.7.17 · 2026-11-20（观察窗外）：滑动动作、软键盘/焦点、剪贴板和可访问性改进。</p></div><div><h4>技术与许可</h4><p>TypeScript、原生 UI 绑定、CLI/MCP；MIT。</p></div><div><h4>适合谁</h4><p>愿意做原型验证、能接受早期框架 API 演进的跨端团队。</p></div><div><h4>限制</h4><p>仍处 0.x；生态、第三方组件、平台细节和升级成本需用真实应用验证。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/meta/astryx">仓库/README</a><a href="https://github.com/meta/astryx/releases/tag/v0.7.17">v0.7.17</a><a href="https://github.com/meta/astryx/blob/main/LICENSE">许可证</a></div></div></details></div>
+        </article>
+
+        <article class="card" data-category="app" data-rank="10" data-weekly="-1" data-total="80240" data-search="toeverything affine knowledge base notes whiteboard rust typescript self hosted crdt">
+          <div class="card-top"><span class="rank">10</span><div class="repo"><h3><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a></h3><div class="kicker">把文档、白板与数据库式组织放进同一知识工作区</div></div><span class="tag app">数据与应用</span></div>
+          <div class="metrics"><div class="metric"><small>累计 Star · 日榜</small><strong>80,240</strong></div><div class="metric missing"><small>周榜新增</small><strong>未取得</strong></div><div class="metric"><small>今日新增</small><strong>+461</strong></div></div>
+          <p class="one-line"><span class="label">事实</span> 11 月 30 日官方日榜项目；观察窗内有 11 月 23–26 日 Canary 预发布。</p>
+          <p class="fact-line"><span class="label claim">项目方定位</span> 隐私优先、可自托管的知识库，将规划、组织与创作合并。</p>
+          <p class="fact-line"><span class="label editor">编辑判断</span> 当前热度不等于 Canary 可用于生产；首次部署应从副本数据和明确备份/升级方案开始。</p>
+          <div class="details"><details><summary>展开用途、变化与限制</summary><div class="detail-grid"><div><h4>解决的问题</h4><p>减少笔记、白板、数据库视图与任务规划之间的工具切换。</p></div><div><h4>主要场景</h4><p>团队知识库、研究笔记、白板协作、个人工作区与自托管。</p></div><div><h4>近期变化</h4><p>2026.11.26-canary.905 · 11 月 26 日：完成 server 与 macOS 目标；发布页未提供面向用户的变更清单。</p></div><div><h4>技术与许可</h4><p>TypeScript、Rust、Electron、CRDT、Docker；社区版 MIT。</p></div><div><h4>适合谁</h4><p>希望统一文档与白板、并有能力维护自托管栈的个人或团队。</p></div><div><h4>限制</h4><p>本周版本是 Canary；移动端/桌面端目标完成状态不一；企业版未来将有不同能力边界。</p></div></div><div class="sources"><strong>直接来源</strong><div class="source-row"><a href="https://github.com/toeverything/AFFiNE">仓库/README</a><a href="https://github.com/toeverything/AFFiNE/releases/tag/v2026.11.26-canary.905">Canary Release</a><a href="https://github.com/toeverything/AFFiNE/blob/canary/LICENSE">许可证说明</a></div></div></details></div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有匹配的项目。清空搜索或切换分类后再试。</div>
+    </section>
+
+    <section>
+      <div class="section-head"><div><div class="eyebrow">WHAT TO DO NEXT</div><h2>方向观察与开发者行动</h2></div><p>以下为基于本期样本的一次性编辑判断，不是全站趋势统计。</p></div>
+      <div class="observations">
+        <article class="observation"><h3>Agent 正在从聊天走向“可执行技能”</h3><p>nod、open-code-review、stitch-skills、obsidian-skills 都把 Agent 接到真实工具或格式。行动：先定义最小权限、可回滚动作和人工确认点，再接生产账号。</p></article>
+        <article class="observation"><h3>预发布标签必须进入评估流程</h3><p>Sure 本期是 RC，AFFiNE 是 Canary，Astryx 仍处 0.x。行动：将稳定/RC/Canary 分环境部署，记录数据库迁移与回滚路径，不因 Trending 热度跳过版本治理。</p></article>
+        <article class="observation"><h3>成熟底座仍会因“具体更新”重回视野</h3><p>NGINX 的安全修复与 Univer 的权限/兼容性更新都比营销叙事更可执行。行动：用项目 Release 与自身依赖清单做差异检查，而不是只追逐新仓库。</p></article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><div><div class="eyebrow">METHODOLOGY</div><h2>来源、口径与边界</h2></div></div>
+      <div class="method">
+        <div><strong>榜单发现</strong><span>先看周榜：因官方页面未完整返回，采用 2026-11-29 06:58 UTC 的 15 项快照。日榜补充来自 2026-11-30 GitHub 官方 Trending 页面。</span></div>
+        <div><strong>一手核验</strong><span>项目说明、更新日期、预发布状态与许可尽量回到官方仓库、README、Releases、LICENSE。社区或镜像只用于发现，不作为项目事实依据。</span></div>
+        <div><strong>指标纪律</strong><span>周新增与今日新增不互推；快照总 Star 不称实时值；缺失字段不填 0。没有跨期样本，因此不绘制增长曲线、不声称环比或排名变化。</span></div>
+      </div>
+      <div class="notice"><strong>免责声明</strong>　本报告未运行、审计或渗透测试任何项目；Star 与榜单位置仅表示当期关注度，不能证明质量、稳定性、生产可用性或安全性。时间精度按来源页面显示；观察窗为北京时间自然日，周榜快照自身的“近七日”则以其采集时刻为边界。</div>
+      <div class="source-row"><a href="https://github.com/trending?since=weekly">GitHub Trending 周榜入口</a><a href="https://github.com/trending?since=daily">GitHub Trending 日榜入口</a><a href="https://githubtrending.today/weekly/">本次使用的周榜快照</a></div>
+    </section>
+  </main>
+
+  <footer><div class="shell">GitHub 热门项目周报 · 2026-11-30　｜　编辑精选，不构成安全、法律、投资或采购建议　｜　自包含 UTF-8 HTML，无外部字体、脚本或图片依赖</div></footer>
+  <script>
+    (()=>{
+      const grid=document.querySelector('#cards'), cards=[...grid.querySelectorAll('.card')], search=document.querySelector('#search'), sort=document.querySelector('#sort'), buttons=[...document.querySelectorAll('.filter')], count=document.querySelector('#count'), empty=document.querySelector('#empty');
+      let category='all';
+      const apply=()=>{
+        const q=search.value.trim().toLowerCase(); let visible=0;
+        cards.forEach(card=>{const okCat=category==='all'||card.dataset.category===category;const okQ=!q||card.dataset.search.toLowerCase().includes(q)||card.textContent.toLowerCase().includes(q);card.classList.toggle('hidden',!(okCat&&okQ));if(okCat&&okQ)visible++;});
+        const key=sort.value; const sorted=[...cards].sort((a,b)=>{if(key==='rank')return +a.dataset.rank-+b.dataset.rank;const av=+a.dataset[key],bv=+b.dataset[key];if(av<0&&bv>=0)return 1;if(bv<0&&av>=0)return -1;return bv-av||+a.dataset.rank-+b.dataset.rank;});sorted.forEach(c=>grid.append(c));count.textContent=`${visible} / ${cards.length}`;empty.style.display=visible?'none':'block';
+      };
+      search.addEventListener('input',apply);sort.addEventListener('change',apply);buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));btn.classList.add('active');category=btn.dataset.filter;apply()}));apply();
+    })();
+  </script>
+</body>
+</html>

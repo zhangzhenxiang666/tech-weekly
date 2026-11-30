@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "column": "rust",
+  "date": "2026-11-30",
+  "title": "Rust 热点周报｜2026-11-30",
+  "summary": "原文整理 9 个主题，涵盖 Rust 1.100.1 稳定版回归修复、密码学与 OpenPGP 依赖安全公告、rust-analyzer 周版和项目活动公告。",
+  "coverage": "2026-11-23 至 2026-11-29；期刊日期 2026-11-30。检索至 2026-11-30 08:00（中国标准时间）。",
+  "provenance": "原始对话交付与持久文件库的文件名、大小和 SHA-256 一致。保留稳定版发布、安全披露和活动公告的区别，以及按 feature、后端、目标平台、输入边界核对受影响依赖的说明。编辑分类不是生态趋势或热度排行。 归档按字节保留原件，核验 SHA-256、HTML 完整性、静态脚本和外链。来源链接摘自原文；未重新逐条核验新闻事实，也未复现项目或模型评测。站点导览不替代原文。",
+  "original": {
+    "path": "rust-weekly-2026-11-30.html",
+    "sha256": "e1659c9ba96807a55c8a3ba469c0bc1f2ddd082d94d298f1bfa222cb1bb652a9"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "Rust 官方发布公告 ↗",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/"
+    },
+    {
+      "id": "source-2",
+      "title": "RUSTSEC-2026-0620 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0620.html"
+    },
+    {
+      "id": "source-3",
+      "title": "长行 DoS",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0610.html"
+    },
+    {
+      "id": "source-4",
+      "title": "Argon2 S2K",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0613.html"
+    },
+    {
+      "id": "source-5",
+      "title": "WKD 符号链接",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0604.html"
+    },
+    {
+      "id": "source-6",
+      "title": "下载上限",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0605.html"
+    },
+    {
+      "id": "source-7",
+      "title": "sqz 命令注入",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0617.html"
+    },
+    {
+      "id": "source-8",
+      "title": "RUSTSEC-2026-0602",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0602.html"
+    },
+    {
+      "id": "source-9",
+      "title": "RUSTSEC-2026-0603",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0603.html"
+    },
+    {
+      "id": "source-10",
+      "title": "RUSTSEC-2026-0600 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0600.html"
+    },
+    {
+      "id": "source-11",
+      "title": "RUSTSEC-2026-0619 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0619.html"
+    },
+    {
+      "id": "source-12",
+      "title": "RUSTSEC-2026-0601 ↗",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0601.html"
+    },
+    {
+      "id": "source-13",
+      "title": "官方 Release 2026-11-23 ↗",
+      "url": "https://github.com/rust-lang/rust-analyzer/releases/tag/2026-11-23"
+    },
+    {
+      "id": "source-14",
+      "title": "Inside Rust 原文 ↗",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/11/23/all-hands-2027/"
+    },
+    {
+      "id": "source-15",
+      "title": "Rust 1.100.0 官方公告（背景）↗",
+      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/"
+    }
+  ]
+}
