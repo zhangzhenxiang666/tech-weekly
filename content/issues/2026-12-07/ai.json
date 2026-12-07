@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "column": "ai",
+  "date": "2026-12-07",
+  "title": "AI 可视化周报｜2026-12-07",
+  "summary": "原文整理 12 条动态，涵盖开放权重、实时语音、Agent 工作流和工具动作的策略检查。",
+  "coverage": "2026-11-30 至 2026-12-06（北京时间）；期刊日期 2026-12-07。",
+  "provenance": "原始对话交付与文件库原件的日期、文件名、大小及 SHA-256 一致；按字节保留原件。来源摘自原文；同步未重新逐条核验新闻事实，导览不替代原报告。",
+  "original": {
+    "path": "ai-weekly-2026-12-07.html",
+    "sha256": "b16d20c8b32dc9cdc7d7d8a725dbbbd3e4c05bcc344ef79c6e448b7dc19bb659"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "官方模型卡",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "source-2",
+      "title": "价格与产品页",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "id": "source-3",
+      "title": "服务卡",
+      "url": "https://docs.aws.amazon.com/ai/responsible-ai/amazon-ergo/overview.html"
+    },
+    {
+      "id": "source-4",
+      "title": "AWS 公告",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+    },
+    {
+      "id": "source-5",
+      "title": "FAQ",
+      "url": "https://aws.amazon.com/greenlight/faqs/"
+    },
+    {
+      "id": "source-6",
+      "title": "原理介绍",
+      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+      "id": "source-7",
+      "title": "正式公告",
+      "url": "https://www.stepfun.com/news/step-5"
+    },
+    {
+      "id": "source-8",
+      "title": "国内 API 文档",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/step-5"
+    },
+    {
+      "id": "source-9",
+      "title": "海外 API 文档",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+    },
+    {
+      "id": "source-10",
+      "title": "Google 公告",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "id": "source-11",
+      "title": "Live API 文档",
+      "url": "https://ai.google.dev/gemini-api/docs/live"
+    },
+    {
+      "id": "source-12",
+      "title": "API 价格",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing/"
+    },
+    {
+      "id": "source-13",
+      "title": "官方公告",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "id": "source-14",
+      "title": "安全与隐私 FAQ",
+      "url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs"
+    },
+    {
+      "id": "source-15",
+      "title": "隐私中心",
+      "url": "https://openai.com/security-and-privacy/dots-privacy/"
+    },
+    {
+      "id": "source-16",
+      "title": "官方公告",
+      "url": "https://zapier.com/blog/agent-built-zaps/"
+    },
+    {
+      "id": "source-17",
+      "title": "Zapier MCP",
+      "url": "https://zapier.com/mcp"
+    },
+    {
+      "id": "source-18",
+      "title": "官方仓库",
+      "url": "https://github.com/QwenLM/Qwen4"
+    },
+    {
+      "id": "source-19",
+      "title": "官方模型卡",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "source-20",
+      "title": "Hugging Face 技术介绍",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "id": "source-21",
+      "title": "官方公告",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "id": "source-22",
+      "title": "模型卡",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed"
+    },
+    {
+      "id": "source-23",
+      "title": "官方公告与价格",
+      "url": "https://mistral.ai/news/voxtral-3/"
+    },
+    {
+      "id": "source-24",
+      "title": "音频文档",
+      "url": "https://docs.mistral.ai/capabilities/audio/"
+    },
+    {
+      "id": "source-25",
+      "title": "区域与数据政策",
+      "url": "https://mistral.ai/cloud/inference/"
+    },
+    {
+      "id": "source-26",
+      "title": "官方公告",
+      "url": "https://mistral.ai/news/content-authenticity/"
+    },
+    {
+      "id": "source-27",
+      "title": "开发文档",
+      "url": "https://docs.mistral.ai/inference/watermarking/"
+    },
+    {
+      "id": "source-28",
+      "title": "公开验证页",
+      "url": "https://mistral.ai/verify/"
+    },
+    {
+      "id": "source-29",
+      "title": "Google Research 公告",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    },
+    {
+      "id": "source-30",
+      "title": "模型卡",
+      "url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+    },
+    {
+      "id": "source-31",
+      "title": "Google Research 解读",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    },
+    {
+      "id": "source-32",
+      "title": "原始论文",
+      "url": "https://arxiv.org/abs/2612.01274"
+    }
+  ]
+}
