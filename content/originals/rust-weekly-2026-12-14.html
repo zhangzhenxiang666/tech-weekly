@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Rust 热点周报｜2026-12-14</title>
+  <style>
+    :root{--rust:#b7410e;--copper:#c66a2b;--amber:#f0a04b;--ink:#24150f;--muted:#6f5b51;--paper:#fffaf4;--cream:#f8eee2;--line:#e9d3bf;--green:#28664f;--red:#a42d2d;--blue:#315f8c;--shadow:0 16px 38px rgba(86,42,18,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#2a1710 0 330px,#f6eee5 330px 100%);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.72}
+    a{color:var(--rust);text-underline-offset:3px}a:hover{color:#7d2608}.wrap{width:min(1160px,calc(100% - 32px));margin:auto}.hero{position:relative;overflow:hidden;color:#fff;padding:42px 0 46px;background:radial-gradient(circle at 80% 20%,rgba(240,160,75,.28),transparent 30%)}
+    .hero:after{content:"";position:absolute;right:-100px;top:-115px;width:360px;height:360px;border:50px solid rgba(255,255,255,.045);border-radius:50%;box-shadow:0 0 0 26px rgba(255,255,255,.025)}
+    .brand{display:flex;align-items:center;gap:14px}.mark{width:50px;height:50px;border-radius:15px;background:#ef8b3d;display:grid;place-items:center;font:800 23px ui-monospace,monospace;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}
+    .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#ffd4ac;font-weight:750}.hero h1{font-size:clamp(34px,6vw,68px);line-height:1.04;margin:22px 0 14px;letter-spacing:-.045em;max-width:820px}.hero p{font-size:clamp(16px,2vw,20px);color:#f5dfd0;max-width:840px;margin:0}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.08);padding:6px 11px;border-radius:999px;font-size:13px}.dot{width:7px;height:7px;border-radius:50%;background:#ffc27f}
+    main{margin-top:-18px;position:relative;padding-bottom:56px}.panel{background:var(--paper);border:1px solid rgba(160,89,45,.18);border-radius:22px;box-shadow:var(--shadow);padding:26px;margin-bottom:22px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.section-title h2{font-size:25px;margin:0;letter-spacing:-.02em}.section-title small{color:var(--muted)}
+    .summary{display:grid;grid-template-columns:1.55fr .8fr;gap:22px}.summary-copy{font-size:17px}.summary-copy p:first-child{margin-top:0}.notice{border-left:4px solid var(--amber);background:#fff2df;padding:14px 16px;border-radius:4px 12px 12px 4px;color:#5e3e28}.countbox{background:linear-gradient(145deg,#f4dcc5,#fff8ed);border-radius:17px;padding:20px;display:grid;gap:13px}.countrow{display:grid;grid-template-columns:78px 1fr 26px;align-items:center;gap:9px;font-size:13px}.bar{height:8px;border-radius:10px;background:#ead8c7;overflow:hidden}.bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--rust),var(--amber))}.countnote{font-size:12px;color:var(--muted);margin:0}
+    .highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.highlight{position:relative;min-height:205px;padding:20px;border-radius:18px;color:#fff;overflow:hidden}.highlight:nth-child(1){background:linear-gradient(145deg,#9e2f14,#d96a28)}.highlight:nth-child(2){background:linear-gradient(145deg,#243541,#416778)}.highlight:nth-child(3){background:linear-gradient(145deg,#315845,#4e846a)}.num{font:800 54px/1 ui-monospace,monospace;opacity:.18;position:absolute;right:16px;top:12px}.highlight h3{font-size:19px;line-height:1.35;margin:28px 0 10px}.highlight p{font-size:14px;color:rgba(255,255,255,.88);margin:0}.highlight a{color:#fff;font-weight:750}
+    .toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.filter{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 13px;font-weight:700;cursor:pointer}.filter.active,.filter:hover{background:var(--rust);border-color:var(--rust);color:#fff}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;min-width:0;box-shadow:0 7px 20px rgba(85,49,28,.055)}.card.hide{display:none}.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.rank{font:800 13px ui-monospace,monospace;color:#fff;background:var(--rust);border-radius:9px;padding:5px 8px;white-space:nowrap}.date{color:var(--muted);font-size:13px;white-space:nowrap}.card h3{font-size:20px;line-height:1.38;margin:13px 0 9px;letter-spacing:-.015em}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.tag{font-size:11px;border-radius:999px;padding:3px 8px;background:var(--cream);color:#6a412a;border:1px solid #edd6c2}.tag.release{background:#e5f3eb;color:#1f6248;border-color:#c3e2d1}.tag.security{background:#fbe7e5;color:#922c26;border-color:#f1c9c5}.tag.tool{background:#e8f0f8;color:#28577d;border-color:#cadced}.tag.proposal{background:#f2eafa;color:#684585;border-color:#dfcfef}.fact{margin:0 0 12px}.impact{background:#faf4ed;border-radius:12px;padding:12px 13px;margin-top:auto;font-size:14px}.impact strong{color:var(--rust)}details{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}summary{cursor:pointer;font-weight:750;color:#6d3b24}details ul{padding-left:20px;margin:8px 0}.source{display:inline-block;margin-top:10px;font-weight:750}
+    .timeline{position:relative;margin-left:8px;padding-left:26px}.timeline:before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:#d7b99f}.event{position:relative;display:grid;grid-template-columns:120px 1fr;gap:16px;padding:0 0 18px}.event:before{content:"";position:absolute;left:-26px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--rust);box-shadow:0 0 0 4px #f4dfcc}.event time{font:750 13px ui-monospace,monospace;color:var(--rust)}.event p{margin:0}.sources{columns:2;column-gap:30px}.sources li{break-inside:avoid;margin-bottom:8px}.foot{font-size:13px;color:var(--muted);text-align:center;margin-top:28px}.noscript{background:#fff1d6;padding:10px 14px;border-radius:10px}
+    @media(max-width:800px){body{background:linear-gradient(180deg,#2a1710 0 420px,#f6eee5 420px)}.summary,.grid{grid-template-columns:1fr}.highlights{grid-template-columns:1fr}.highlight{min-height:160px}.sources{columns:1}.event{grid-template-columns:1fr;gap:2px}.panel{padding:20px}.hero{padding-top:30px}.wrap{width:min(100% - 20px,1160px)}}
+    @media print{body{background:#fff;font-size:11pt}.hero{background:#5c2b1b!important;padding:20px 0}.hero h1{font-size:32pt}.panel,.card{box-shadow:none;break-inside:avoid}.toolbar{display:none}.grid{display:block}.card{margin-bottom:12px}.highlight{min-height:auto;break-inside:avoid}.sources{columns:1}details{display:block}details>*{display:block}.foot{margin-top:12px}a{color:#64250f;text-decoration:none}main{margin-top:0}.panel{border-color:#bbb}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand"><div class="mark">Rs</div><div><div class="kicker">Rust Weekly Brief</div><div>一手来源 · 版本边界 · 实际影响</div></div></div>
+      <h1>Rust 热点周报</h1>
+      <p>安全公告密集的一周：从 JSON 解析、云端协议栈到密码学验证，升级动作比“新特性尝鲜”更重要。</p>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span>本期日期 2026-12-14</span>
+        <span class="pill"><span class="dot"></span>覆盖 2026-12-07 — 2026-12-13</span>
+        <span class="pill"><span class="dot"></span>检索完成 2026-12-14 08:39（中国标准时间）</span>
+        <span class="pill"><span class="dot"></span>9 条重点动态</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel summary" aria-labelledby="summary-title">
+      <div class="summary-copy">
+        <div class="section-title"><h2 id="summary-title">本周摘要</h2></div>
+        <p><strong>本周没有新的 Rust 或 Cargo 稳定版。</strong>真正需要开发团队立即处理的是一批 RustSec 公告：<code>serde_json</code> 的三个问题可统一通过升级到 <code>1.0.157+</code> 收口；使用 AWS SDK 服务端、Datadog Trace Context、lettre 文件传输或特定密码学 API 的项目，也应按各自触发条件排查。</p>
+        <p>异步生态方面，Tokio 发布 1.54.2/1.53.4，集中加固 panic 与自定义 waker 的异常路径；开发工具方面，rust-analyzer 周更改善 trait impl 索引性能并修复多个崩溃与辅助操作问题。</p>
+        <div class="notice"><strong>资料完整性：</strong>本期仅纳入 12 月 7—13 日间可由官方博客、项目发布页或 RustSec 原文核验的事项。没有用旧闻填补语言与 Cargo 栏目；安全公告中的“报告日期”与“公开发布/签发日期”已分开，以公告签发日计入本周。</div>
+      </div>
+      <aside class="countbox" aria-label="编辑整理分类计数">
+        <strong>本期构成</strong>
+        <div class="countrow"><span>安全</span><span class="bar"><i style="width:100%"></i></span><b>6</b></div>
+        <div class="countrow"><span>运行时/工具</span><span class="bar"><i style="width:33%"></i></span><b>2</b></div>
+        <div class="countrow"><span>项目治理</span><span class="bar"><i style="width:17%"></i></span><b>1</b></div>
+        <p class="countnote">编辑整理统计，仅表示本期入选条目类别，不代表生态热度或市场趋势。</p>
+      </aside>
+    </section>
+
+    <section class="panel" aria-labelledby="fast-title">
+      <div class="section-title"><h2 id="fast-title">3 条重点速览</h2><small>先处理最可能影响生产系统的事项</small></div>
+      <div class="highlights">
+        <article class="highlight"><span class="num">01</span><h3>serde_json：三份公告，一次升到 1.0.157+</h3><p>覆盖 RawValue 结构注入、深度绕过导致栈溢出，以及布尔键反序列化未定义行为。<a href="#item-1">查看适用条件 →</a></p></article>
+        <article class="highlight"><span class="num">02</span><h3>p521：特定预哈希签名后，升级还不够</h3><p>若受影响密钥签过 ≥66 字节预哈希，应停用共享 signer、升级并轮换密钥。<a href="#item-2">查看轮换判断 →</a></p></article>
+        <article class="highlight"><span class="num">03</span><h3>AWS Smithy 服务端：小请求可触发栈耗尽</h3><p>未知字段跳过路径无限递归；受影响的生成式服务端没有配置级规避措施。<a href="#item-3">查看修复版本 →</a></p></article>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="hot-title">
+      <div class="section-title"><h2 id="hot-title">热点卡片</h2><small>按实际影响排序；“已发布 / 安全修复 / 治理进展”明确标注</small></div>
+      <div class="toolbar" role="group" aria-label="筛选类别">
+        <button class="filter active" data-filter="all">全部 9</button><button class="filter" data-filter="security">安全 6</button><button class="filter" data-filter="runtime">异步/运行时 1</button><button class="filter" data-filter="tooling">工具 1</button><button class="filter" data-filter="project">项目 1</button>
+      </div>
+      <div class="grid">
+        <article class="card" id="item-1" data-cat="security"><div class="card-top"><span class="rank">#1</span><time class="date">2026-12-07—08</time></div><h3>serde_json 连发三项安全修复，统一升级至 1.0.157+</h3><div class="tags"><span class="tag security">安全修复</span><span class="tag release">已发布</span><span class="tag">JSON / Web</span></div><p class="fact">RustSec 披露三条相互独立的路径：从 <code>Map&lt;String, Value&gt;</code> 构造 <code>RawValue</code> 时可跳过 JSON 结构验证；特制的私有 <code>RawValue</code> 输入可绕过 128 层深度限制并栈溢出；直接把文本 JSON 反序列化到布尔键 map 时，非 ASCII 起始键可触发未定义行为。</p><div class="impact"><strong>实际影响：</strong>使用 Axum、utoipa 或其他 Web 栈并不自动等于受影响，关键在是否命中上述反序列化路径。最稳妥的统一修复是将 <code>serde_json</code> 升到 <code>1.0.157+</code>；属 1.x 内兼容更新，但仍应跑序列化快照与接口回归。</div><details><summary>版本边界与排查点</summary><ul><li>RUSTSEC-2026-0649：修复于 1.0.157；早于 1.0.131 不受影响。</li><li>RUSTSEC-2026-0650：修复于 1.0.157；早于 1.0.29 不受影响。</li><li>RUSTSEC-2026-0659：修复于 1.0.156；早于 1.0.105 不受影响。</li><li>建议运行 <code>cargo tree -i serde_json</code> 与 <code>cargo audit</code>，确认锁文件最终解析结果。</li></ul></details><a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0649.html">RustSec 0649</a> · <a href="https://rustsec.org/advisories/RUSTSEC-2026-0650.html">0650</a> · <a href="https://rustsec.org/advisories/RUSTSEC-2026-0659.html">0659</a></article>
+
+        <article class="card" id="item-2" data-cat="security"><div class="card-top"><span class="rank">#2</span><time class="date">2026-12-09</time></div><h3>p521 预哈希签名可能复用 nonce，特定部署需轮换私钥</h3><div class="tags"><span class="tag security">密码学</span><span class="tag release">已修复</span><span class="tag">高风险条件</span></div><p class="fact"><code>p521</code> 0.14.0-rc.15 与 0.14.0 在配合特定 <code>ecdsa</code> 版本、确定性签署至少 66 字节预哈希时，可能让攻击者通过两份特制签名恢复私钥。普通 P-521/SHA-512 的 64 字节摘要签名不落入该条件。</p><div class="impact"><strong>实际影响：</strong>若无法排除历史上签过 ≥66 字节预哈希，停止所有共享该密钥的 signer，升级到 <code>p521 0.14.1+</code>（或让 0.14.0 解析到 <code>ecdsa 0.17.1+</code>），并生成、替换或撤销旧密钥。仅升级不能消除既往签名暴露。</div><details><summary>适用与不适用条件</summary><ul><li>ECDH-only 与仅验证部署无需因本问题轮换。</li><li>仅使用普通 <code>Signer::sign</code> 进行 P-521/SHA-512 签名的密钥可继续使用。</li><li>升级前后对同一长预哈希签名也可能泄露密钥，因此要先停 signer，再轮换。</li></ul></details><a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0662.html">查看 RUSTSEC-2026-0662 原文 →</a></article>
+
+        <article class="card" id="item-3" data-cat="security"><div class="card-top"><span class="rank">#3</span><time class="date">2026-12-09</time></div><h3>aws-smithy-json：未知字段跳过路径可被远程触发栈耗尽</h3><div class="tags"><span class="tag security">远程 DoS</span><span class="tag">AWS SDK / Smithy</span><span class="tag release">已修复</span></div><p class="fact">smithy-rs 生成的结构体反序列化器会调用未知字段跳过路径；受影响版本没有递归深度上限，未认证攻击者可用体积很小、但深度很高的 JSON 请求让服务端耗尽栈并终止。</p><div class="impact"><strong>实际影响：</strong>重点是用 smithy-rs 生成的<strong>服务端</strong>与接收不可信 JSON 的应用。升级至 <code>aws-smithy-json 0.62.7+</code>；公告明确没有配置级规避办法，边缘层请求体大小限制也未必能挡住“小而深”的载荷。</div><details><summary>为何优先级高</summary><ul><li>网络可达、无需认证、无需大请求。</li><li>CVSS 3.1 为 7.5（高危），主要破坏可用性。</li><li>应检查直接依赖及 AWS SDK 带入的传递依赖。</li></ul></details><a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0661.html">查看 RUSTSEC-2026-0661 原文 →</a></article>
+
+        <article class="card" id="item-4" data-cat="security"><div class="card-top"><span class="rank">#4</span><time class="date">2026-12-10</time></div><h3>ark-crypto-primitives 的 Merkle 多证明校验可接受伪造叶子</h3><div class="tags"><span class="tag security">完整性</span><span class="tag">Merkle proof</span><span class="tag release">已修复</span></div><p class="fact"><code>MultiPath::verify</code> 缓存共享内部节点时，没有把当前叶子与兄弟节点导出的哈希重新比对；第一条 opening 有效后，同一多证明中的后续 opening 可被错误接受。</p><div class="impact"><strong>实际影响：</strong>使用多证明验证资产、状态或承诺完整性的系统应立即升级：0.5 系列到 <code>0.5.1</code>，0.6 系列到 <code>0.6.1+</code>。单路径 <code>Path::verify</code> 与 R1CS gadgets 不受影响；无法升级时可逐条使用单路径验证。</div><details><summary>兼容性提示</summary><p>修复会让过去被错误接受的伪造多证明失败，这是预期的安全收紧；应补充包含多个叶子的负向测试，而不只测试第一条 opening。</p></details><a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0664.html">查看 RUSTSEC-2026-0664 原文 →</a></article>
+
+        <article class="card" id="item-5" data-cat="runtime"><div class="card-top"><span class="rank">#5</span><time class="date">2026-12-11</time></div><h3>Tokio 1.54.2 / 1.53.4 加固 panic 与自定义 waker 异常路径</h3><div class="tags"><span class="tag release">已发布</span><span class="tag">异步运行时</span><span class="tag">稳定性</span></div><p class="fact">补丁集中修复 join waker、<code>LocalSet</code> waker、<code>current_thread</code> park 与 <code>JOIN_WAKER</code> 状态在 panic 时的一致性；若丢弃已捕获的 panic payload 再次 panic，运行时现在会中止。还修复两项未稳定 <code>io_uring</code> 路径。</p><div class="impact"><strong>实际影响：</strong>常规应用较少主动构造会 panic 的 waker，但框架、运行时扩展、测试工具和嵌入式执行环境更可能触发边界。1.54 用户升到 <code>1.54.2</code>；仍锁在 1.53 的项目可升 <code>1.53.4</code>。补丁版升级通常低风险，仍需回归取消、panic hook 与 LocalSet 测试。</div><details><summary>不要误读为性能发布</summary><p>本次重点是异常路径的状态保持与 fail-safe 行为；官方发布说明没有给出吞吐或延迟提升数据。</p></details><a class="source" href="https://github.com/tokio-rs/tokio/releases/tag/tokio-1.54.2">Tokio 1.54.2 发布说明 →</a></article>
+
+        <article class="card" id="item-6" data-cat="security"><div class="card-top"><span class="rank">#6</span><time class="date">2026-12-10</time></div><h3>lettre 0.11.26 同时修复文件越界读取与二次方级换行转换</h3><div class="tags"><span class="tag security">文件泄露 / DoS</span><span class="tag">邮件</span><span class="tag release">已修复</span></div><p class="fact"><code>FileTransport::read</code> / <code>AsyncFileTransport::read</code> 可在攻击者控制 id 时跨出配置目录读取 <code>.eml</code>/<code>.json</code>；另一个问题使字符串正文的 LF→CRLF 转换耗时随行数平方增长。</p><div class="impact"><strong>实际影响：</strong>升到 <code>lettre 0.11.26+</code>。路径遍历仅影响启用 <code>file-transport-envelope</code> 且把不可信 id 传给 read 的应用；二次方问题影响攻击者可控制字符串邮件正文的场景，字节正文不受影响。</div><details><summary>迁移检查</summary><ul><li>审计联系表单、工单或批量邮件中的正文大小与换行来源。</li><li>不要把外部参数直接当作 FileTransport 读取 id。</li><li>升级后回归附件、换行与文件传输功能。</li></ul></details><a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0665.html">路径遍历公告</a> · <a href="https://rustsec.org/advisories/RUSTSEC-2026-0666.html">换行 DoS 公告</a></article>
+
+        <article class="card" id="item-7" data-cat="security"><div class="card-top"><span class="rank">#7</span><time class="date">2026-12-08</time></div><h3>datadog-opentelemetry：无限制 tracestate 解析可远程耗尽资源</h3><div class="tags"><span class="tag security">远程 DoS</span><span class="tag">可观测性</span><span class="tag">Web 后端</span></div><p class="fact">受影响版本解析 W3C <code>tracestate</code> 的 Datadog <code>dd=</code> 成员时，对长度和键值对数量均不设上限；默认启用的上下文提取可让未认证攻击者通过请求头消耗大量 CPU 与内存。</p><div class="impact"><strong>实际影响：</strong>使用 <code>datadog-opentelemetry &gt;=0.1.0,&lt;0.3.3</code> 的互联网服务升级到 <code>0.3.3+</code>。网关请求头大小限制能降低暴露，但不替代依赖升级；同时检查多层代理是否会放大或拼接 tracestate。</div><details><summary>风险边界</summary><p>这是 Datadog 的 OpenTelemetry Rust 集成包问题，不代表所有 OpenTelemetry Rust 应用都受影响。先以 <code>Cargo.lock</code> 的实际解析版本为准。</p></details><a class="source" href="https://rustsec.org/advisories/RUSTSEC-2026-0660.html">查看 RUSTSEC-2026-0660 原文 →</a></article>
+
+        <article class="card" id="item-8" data-cat="tooling"><div class="card-top"><span class="rank">#8</span><time class="date">2026-12-07</time></div><h3>rust-analyzer 2026-12-07：trait impl 索引优化与多项崩溃修复</h3><div class="tags"><span class="tag tool">开发工具</span><span class="tag release">v0.3.3146</span><span class="tag">IDE</span></div><p class="fact">本周版按 trait 索引 crate 与依赖中的 impl，并预驻留常见 solver 变量；同时修复文件未被监视时变化导致事件循环 panic、自动导入排除规则、宏展开重复使用时部分 assist 崩溃等问题。</p><div class="impact"><strong>实际影响：</strong>大型 workspace、trait 密集代码库和经常生成文件的项目最值得跟进。编辑器扩展通常会自动更新；固定二进制的 CI/远程开发镜像可升级到 <code>2026-12-07 / v0.3.3146</code>。这是周更工具版本，团队应避免客户端与服务器混用不同版本。</div><details><summary>本周明确列出的改进</summary><ul><li>性能：按 trait 索引 impl；预驻留 solver 常见变量。</li><li>修复：ref async closure 捕获、auto-import exclusions、event loop panic。</li><li>体验：过期 toolchain 提示改为非模态通知。</li></ul></details><a class="source" href="https://github.com/rust-lang/rust-analyzer/releases/tag/2026-12-07">rust-analyzer 发布说明 →</a></article>
+
+        <article class="card" id="item-9" data-cat="project"><div class="card-top"><span class="rank">#9</span><time class="date">2026-12-10</time></div><h3>Rust Leadership Council 公布董事人选与 2027 资金提案</h3><div class="tags"><span class="tag proposal">治理进展</span><span class="tag">非版本发布</span><span class="tag">Rust Project</span></div><p class="fact">Council 宣布 Jana Dönszelmann 与 Nia Deckers 当选新的 Project Directors，并汇总约 130 万美元的 2027 资金申请方向，包括延续/新增 Maintainers in Residence、compiler-ops 与项目管理、旅行支持、All Hands 及 CI Mac 资源。</p><div class="impact"><strong>实际影响：</strong>这不是语言或编译器功能承诺，也不等于所有预算已获批；它影响的是维护能力、CI 基础设施与项目可持续性。对依赖 Rust 工具链交付的团队而言，可关注 Security team charter 的 FCP 与资金落实情况。</div><details><summary>已完成与仍在推进</summary><ul><li><strong>已完成：</strong>两名 Project Directors 选举。</li><li><strong>提案/申请：</strong>2027 多项资金支持，金额和范围仍可能调整。</li><li><strong>进行中：</strong>全项目 Security team charter 已进入最终评论流程。</li></ul></details><a class="source" href="https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/">Inside Rust 原文 →</a></article>
+      </div>
+      <noscript><p class="noscript">浏览器未启用 JavaScript；全部卡片仍已完整显示，筛选按钮不可用。</p></noscript>
+    </section>
+
+    <section class="panel" aria-labelledby="timeline-title">
+      <div class="section-title"><h2 id="timeline-title">事件时间线</h2><small>日期为发布/公告签发日，而非漏洞最初报告日</small></div>
+      <div class="timeline">
+        <div class="event"><time>12 月 07 日</time><p><strong>serde_json</strong> 两项公告签发；<strong>rust-analyzer</strong> 发布 v0.3.3146。</p></div>
+        <div class="event"><time>12 月 08 日</time><p><strong>serde_json</strong> 第三项公告与 <strong>datadog-opentelemetry</strong> tracestate DoS 公告签发。</p></div>
+        <div class="event"><time>12 月 09 日</time><p><strong>p521</strong> 私钥恢复风险与 <strong>aws-smithy-json</strong> 远程 DoS 公告签发。</p></div>
+        <div class="event"><time>12 月 10 日</time><p><strong>ark-crypto-primitives</strong>、<strong>lettre</strong> 公告发布；Inside Rust 发布 Council 更新。</p></div>
+        <div class="event"><time>12 月 11 日</time><p><strong>Tokio 1.54.2 / 1.53.4</strong> 发布，修复多个 panic/waker 异常路径。</p></div>
+        <div class="event"><time>12 月 12—13 日</time><p>官方 Rust 发布索引未出现新的 Rust/Cargo 稳定版；未以旧内容补位。</p></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="sources-title">
+      <div class="section-title"><h2 id="sources-title">直接来源</h2><small>优先官方发布页、RustSec 与 Inside Rust</small></div>
+      <ol class="sources">
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0649.html">RUSTSEC-2026-0649 · serde_json RawValue 结构验证</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0650.html">RUSTSEC-2026-0650 · serde_json 深度限制绕过</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0659.html">RUSTSEC-2026-0659 · serde_json 布尔键未定义行为</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0662.html">RUSTSEC-2026-0662 · p521 nonce 复用风险</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0661.html">RUSTSEC-2026-0661 · aws-smithy-json 递归 DoS</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0664.html">RUSTSEC-2026-0664 · ark Merkle 多证明</a></li>
+        <li><a href="https://github.com/tokio-rs/tokio/releases/tag/tokio-1.54.2">Tokio 1.54.2 发布说明</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0665.html">RUSTSEC-2026-0665 · lettre 路径遍历</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0666.html">RUSTSEC-2026-0666 · lettre 二次方换行转换</a></li>
+        <li><a href="https://rustsec.org/advisories/RUSTSEC-2026-0660.html">RUSTSEC-2026-0660 · datadog-opentelemetry DoS</a></li>
+        <li><a href="https://github.com/rust-lang/rust-analyzer/releases/tag/2026-12-07">rust-analyzer 2026-12-07 发布说明</a></li>
+        <li><a href="https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/">Inside Rust · Leadership Council update</a></li>
+        <li><a href="https://blog.rust-lang.org/releases/">Rust 官方发布索引（用于核对本周无稳定版）</a></li>
+      </ol>
+      <p class="foot">编辑原则：重要性优先，不以条数凑版；“升级建议”均附触发条件与兼容性提醒。本文不是安全审计或法律意见，请以锁文件、调用路径和部署边界为准。</p>
+    </section>
+  </main>
+  <script>
+    (()=>{const buttons=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.card')];buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;cards.forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f));}));})();
+  </script>
+</body>
+</html>

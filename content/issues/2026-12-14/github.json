@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "column": "github",
+  "date": "2026-12-14",
+  "title": "GitHub 热门项目周报｜2026-12-14",
+  "summary": "原文选录 11 个项目，编辑首选包括 Magnitude、Context Mode 和 World Monitor。",
+  "coverage": "2026-12-08 至 2026-12-14（按原文口径）；期刊日期 2026-12-14。",
+  "provenance": "原始对话交付与文件库原件的日期、文件名、大小及 SHA-256 一致；按字节保留原件。官方 Trending 周榜未完整返回；周榜采用 2026-12-13 07:27 UTC 保存的 17 项快照，另列日榜补充，不代表完整实时周榜。来源摘自原文；同步未重新逐条核验新闻事实，导览不替代原报告。",
+  "original": {
+    "path": "github-weekly-2026-12-14.html",
+    "sha256": "e41d1831bb9b0ca6dff249cb24a095f03bd97d07f37089ca696425703ee40eee"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "GitHub 周榜入口",
+      "url": "https://github.com/trending?since=weekly"
+    },
+    {
+      "id": "source-2",
+      "title": "GitHub 日榜入口",
+      "url": "https://github.com/trending?since=daily"
+    },
+    {
+      "id": "source-3",
+      "title": "本次周榜快照",
+      "url": "https://githubtrending.today/weekly/"
+    },
+    {
+      "id": "source-4",
+      "title": "12 月 13 日日榜快照",
+      "url": "https://githubtrending.today/2026/2026-12-13"
+    },
+    {
+      "id": "source-5",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "id": "source-6",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "id": "source-7",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "id": "source-8",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "id": "source-9",
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "id": "source-10",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "id": "source-11",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "id": "source-12",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "id": "source-13",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "id": "source-14",
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "id": "source-15",
+      "title": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm"
+    }
+  ]
+}

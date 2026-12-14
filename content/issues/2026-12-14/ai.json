@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "column": "ai",
+  "date": "2026-12-14",
+  "title": "AI 可视化周报｜2026-12-14",
+  "summary": "原文聚焦长程 Agent、多模态模型、异步工具及全模态检索。",
+  "coverage": "2026-12-07 至 2026-12-13（北京时间）；期刊日期 2026-12-14。",
+  "provenance": "原始对话交付与文件库原件的日期、文件名、大小及 SHA-256 一致；按字节保留原件。来源摘自原文；同步未重新逐条核验新闻事实，导览不替代原报告。",
+  "original": {
+    "path": "ai-weekly-2026-12-14.html",
+    "sha256": "b518b41d3088b8c0b91cacbb4e04ee5d0eae6cd3c58c3797073530b73198233b"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "OpenAI 发布公告",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "source-2",
+      "title": "模型参考",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    },
+    {
+      "id": "source-3",
+      "title": "API Changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "id": "source-4",
+      "title": "官方 Changelog",
+      "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+    },
+    {
+      "id": "source-5",
+      "title": "异步工具文档",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+    },
+    {
+      "id": "source-6",
+      "title": "官方 Changelog",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+      "id": "source-7",
+      "title": "产品更新总览",
+      "url": "https://claude.com/resources/product-updates"
+    },
+    {
+      "id": "source-8",
+      "title": "Google 发布公告",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "source-9",
+      "title": "Gemini API 价目",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "id": "source-10",
+      "title": "Google 发布公告",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "id": "source-11",
+      "title": "Flow 能力说明",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+    },
+    {
+      "id": "source-12",
+      "title": "Meta Research 公告",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "id": "source-13",
+      "title": "Meta 开发者入口",
+      "url": "https://ai.meta.com/resources/models-and-libraries/llama-downloads/"
+    },
+    {
+      "id": "source-14",
+      "title": "Google 试点公告",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "id": "source-15",
+      "title": "官方技术说明",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant"
+    },
+    {
+      "id": "source-16",
+      "title": "Claude Platform 文档",
+      "url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants"
+    },
+    {
+      "id": "source-17",
+      "title": "状态公告",
+      "url": "https://claude.com/changelog/workload-authorization-grant-beta"
+    },
+    {
+      "id": "source-18",
+      "title": "官方仓库",
+      "url": "https://github.com/Tencent/WeMM-Embedding"
+    },
+    {
+      "id": "source-19",
+      "title": "3B 模型卡",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B"
+    },
+    {
+      "id": "source-20",
+      "title": "原始技术报告",
+      "url": "https://arxiv.org/abs/2612.15097"
+    },
+    {
+      "id": "source-21",
+      "title": "官方模型卡",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+    },
+    {
+      "id": "source-22",
+      "title": "Tinker 文档",
+      "url": "https://tinker-docs.thinkingmachines.ai/"
+    },
+    {
+      "id": "source-23",
+      "title": "NAR 模型卡",
+      "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B"
+    },
+    {
+      "id": "source-24",
+      "title": "AR 模型卡",
+      "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B"
+    },
+    {
+      "id": "source-25",
+      "title": "官方仓库",
+      "url": "https://github.com/meituan-longcat/LongCat-AudioDiT2"
+    }
+  ]
+}

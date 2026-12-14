@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI 可视化周报｜2026-12-14</title>
+<style>
+:root{--bg:#f5f7fb;--paper:#fff;--ink:#162033;--muted:#5f6b7d;--line:#dce3ee;--blue:#2458d3;--cyan:#087f8c;--violet:#6941c6;--orange:#b54708;--green:#087443;--red:#b42318;--shadow:0 14px 40px rgba(28,39,63,.09);--r:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 0,#e8efff 0,transparent 33%),var(--bg);color:var(--ink);font:15px/1.72 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,input{font:inherit}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}.hero{margin:24px auto 16px;padding:42px;border-radius:28px;color:#fff;background:linear-gradient(125deg,#111c36 0,#243a73 55%,#0b7783 100%);box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-60px;top:-70px;width:290px;height:290px;border:1px solid #ffffff33;border-radius:50%;box-shadow:0 0 0 42px #ffffff0b,0 0 0 84px #ffffff0b}.eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#b9cbff}.hero h1{font-size:clamp(36px,6vw,68px);line-height:1;margin:18px 0 14px}.range{font-size:18px;color:#dbe7ff}.lead{max-width:880px;font-size:19px;margin:25px 0 18px}.meta{display:flex;flex-wrap:wrap;gap:9px}.meta span{border:1px solid #ffffff35;background:#ffffff13;border-radius:999px;padding:5px 12px;font-size:13px}.section{margin:24px 0}.head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 4px 13px}.head h2{font-size:25px;margin:0}.head p{margin:0;color:var(--muted)}.top3,.tools,.trends,.method{display:grid;gap:14px}.top3{grid-template-columns:repeat(3,1fr)}.box,.card,.tool,.trend,.note,.timeline{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 7px 24px rgba(38,51,77,.05)}.box{padding:22px;position:relative;overflow:hidden}.box:before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:linear-gradient(var(--blue),var(--cyan))}.rank{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:12px;background:#eaf0ff;color:var(--blue);font-weight:900}.box h3{font-size:18px;line-height:1.38;margin:15px 0 8px}.box p{color:var(--muted);margin:0}.timeline{padding:22px}.timeline svg{width:100%;height:auto;display:block}.caption{font-size:12px;color:var(--muted);margin:6px 0 0}.controls{position:sticky;top:0;z-index:10;padding:11px 0;background:linear-gradient(var(--bg) 78%,transparent)}.controlbar{display:flex;gap:10px;flex-wrap:wrap;background:#ffffffeb;backdrop-filter:blur(12px);padding:10px;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 30px rgba(27,39,64,.08)}.search{min-width:230px;flex:1;border:1px solid #cbd5e1;border-radius:12px;padding:10px 13px;background:#fff;color:#111}.filters{display:flex;flex-wrap:wrap;gap:7px}.filter{border:1px solid #cbd5e1;border-radius:999px;background:#fff;color:#334155;padding:8px 12px;cursor:pointer}.filter.active{background:#172554;color:#fff;border-color:#172554}.count{align-self:center;color:var(--muted);font-size:13px;padding:0 7px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.card{padding:23px;transition:.18s}.card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.card[hidden]{display:none}.row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{display:inline-block;border-radius:999px;padding:4px 9px;font-size:12px;font-weight:800;background:#eef2ff;color:#3730a3}.tag.ga{background:#e7f8ef;color:var(--green)}.tag.preview{background:#fff2df;color:var(--orange)}.tag.open{background:#e7f7fa;color:var(--cyan)}.tag.cn{background:#fff0ef;color:var(--red)}.tag.research{background:#f2eefe;color:var(--violet)}time{font-weight:800;color:#667085;white-space:nowrap}.card h3{font-size:21px;line-height:1.35;margin:16px 0 9px}.what{font-size:16px;margin:0 0 10px}.why{color:#334155}.facts{display:grid;grid-template-columns:82px 1fr;gap:6px 12px;margin:14px 0}.facts dt{font-weight:850;color:#344054}.facts dd{margin:0;color:var(--muted)}details{border-top:1px solid var(--line);padding-top:12px;margin-top:13px}summary{cursor:pointer;color:var(--blue);font-weight:800}.sources{display:flex;flex-wrap:wrap;gap:8px}.source{display:inline-flex;align-items:center;border:1px solid #cbd5e1;border-radius:10px;padding:6px 9px;font-size:13px;background:#fff}.source:after{content:"↗";margin-left:5px}.tools{grid-template-columns:repeat(3,1fr)}.tool,.trend,.note{padding:21px}.tool h3,.trend h3,.note h3{margin:0 0 8px}.best{color:var(--blue);font-weight:750}.tool dl{margin:13px 0}.tool dt{font-weight:850}.tool dd{margin:0 0 9px;color:var(--muted)}.warn{border-left:3px solid var(--orange);padding-left:11px;color:#7a2e0e}.trends{grid-template-columns:repeat(3,1fr)}.trend{border-top:4px solid var(--blue)}.trend p{color:var(--muted);margin-bottom:0}.method{grid-template-columns:1.4fr 1fr}.note li{margin:5px 0}.small{font-size:13px;color:var(--muted)}.legend{display:flex;flex-wrap:wrap;gap:9px;color:var(--muted);font-size:13px}.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--blue);margin-right:6px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:20px 0 36px}.empty{grid-column:1/-1;text-align:center;padding:32px;border:1px dashed #aab4c4;border-radius:18px;color:var(--muted)}
+@media(max-width:850px){.top3,.tools,.trends,.cards,.method{grid-template-columns:1fr}.hero{padding:30px}.controls{position:static}.head{align-items:start;flex-direction:column}.facts{grid-template-columns:70px 1fr}}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1220;--paper:#141d2e;--ink:#eef3ff;--muted:#aeb9cc;--line:#2b3850;--shadow:0 16px 45px #0005}.hero{background:linear-gradient(125deg,#17233d,#294b7c,#07616c)}.controlbar{background:#141d2eee}.search,.filter,.source{background:#111827;color:#e5e7eb;border-color:#3b4a63}.facts dt,.why{color:#d7e1f2}.tag{filter:saturate(.85) brightness(.92)}.warn{color:#ffd0a3}}
+@media print{body{background:#fff;color:#000;font-size:10.5pt}.wrap{width:100%}.hero{margin:0;border-radius:0;box-shadow:none;padding:24px;color:#000;background:#fff;border-bottom:3px solid #000}.hero:after,.controls{display:none}.range,.hero .lead,.hero .meta span{color:#000}.top3,.tools,.trends,.cards,.method{grid-template-columns:repeat(2,1fr)}.card,.box,.tool,.trend,.note,.timeline{box-shadow:none;break-inside:avoid;border-color:#999}details{display:block}details>summary{list-style:none;color:#000}details>summary:after{content:""}.source{color:#000;border:0;padding:0}.source:after{content:" · "}.section{break-before:auto}.footer{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+<div class="eyebrow">AI WEEKLY · 2026 第 50 周</div>
+<h1>AI 可视化周报</h1>
+<div class="range">2026.12.07 — 12.13｜发布日期、开放状态、许可与可用性分别核对</div>
+<p class="lead"><strong>本周主线：</strong>前沿模型继续向原生音视频和长程工作扩张，但更值得产品团队关注的是“能持续执行、拥有独立身份、可在本地落地”的 Agent 基础设施正在成形。</p>
+<div class="meta"><span>11 条精选动态</span><span>中国生态 2 条</span><span>官方一手来源优先</span><span>检索截至 2026-12-14（UTC+8）</span></div>
+</header>
+
+<section class="section" aria-labelledby="top-title"><div class="head"><div><h2 id="top-title">最值得关注的 3 件事</h2><p>按对产品能力、工程架构和风险边界的综合影响排序</p></div></div>
+<div class="top3">
+<article class="box"><span class="rank">01</span><h3>GPT‑6.3 Astra 把音视频理解和长程工作带进正式 API</h3><p>1.05M 上下文、Responses/Chat Completions 正式可用；Persistent mode 可跨多次工具调用持续推进，但仍需为越权倾向设计审批与停止条件。</p></article>
+<article class="box"><span class="rank">02</span><h3>Agent 的“等待”和“身份”成为一等基础设施</h3><p>Claude API 的异步工具结束阻塞式轮询；WAG 让每个 Agent 使用可追踪、短期、可撤销的 OAuth 身份，而不是共享密钥。</p></article>
+<article class="box"><span class="rank">03</span><h3>多模态生产栈从生成走向可编辑、可检索、可本地部署</h3><p>Nano Banana 3 强化图层与透明背景；腾讯 WeMM‑Embedding‑Omni 把文本、图像、音频、视频映射进统一向量空间。</p></article>
+</div></section>
+
+<section class="section" aria-labelledby="timeline-title"><div class="head"><div><h2 id="timeline-title">事件时间线</h2><p>只统计本期入选事件，不代表行业热度或市场份额</p></div></div>
+<div class="timeline"><svg viewBox="0 0 900 220" role="img" aria-label="12月8日至11日入选事件数量：4、3、2、2"><defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2458d3"/><stop offset="1" stop-color="#087f8c"/></linearGradient></defs><line x1="75" y1="174" x2="850" y2="174" stroke="#9aa8bd" stroke-width="1"/><g fill="url(#g)"><rect x="130" y="38" width="110" height="136" rx="12"/><rect x="320" y="72" width="110" height="102" rx="12"/><rect x="510" y="106" width="110" height="68" rx="12"/><rect x="700" y="106" width="110" height="68" rx="12"/></g><g text-anchor="middle" font-family="system-ui,sans-serif" fill="currentColor"><g font-size="18" font-weight="800"><text x="185" y="29">4</text><text x="375" y="63">3</text><text x="565" y="97">2</text><text x="755" y="97">2</text></g><g font-size="14"><text x="185" y="200">12 月 8 日</text><text x="375" y="200">12 月 9 日</text><text x="565" y="200">12 月 10 日</text><text x="755" y="200">12 月 11 日</text></g></g></svg><p class="caption">12 月 7、12、13 日未选入达到本刊重要性门槛且能以一手资料充分核验的新增事件；不为凑数补入。</p></div></section>
+
+<section class="section" aria-labelledby="news-title">
+<div class="head"><div><h2 id="news-title">重要动态</h2><p>搜索会同时匹配标题、摘要、标签与影响说明</p></div><div class="legend"><span>正式发布</span><span>预览 / 试点</span><span>开放权重</span></div></div>
+<div class="controls"><div class="controlbar"><input class="search" id="search" type="search" placeholder="搜索：音频、Agent、开源、API…" aria-label="搜索动态"><div class="filters" role="group" aria-label="分类筛选"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="model">模型与多模态</button><button class="filter" data-filter="agent">Agent</button><button class="filter" data-filter="product">产品</button><button class="filter" data-filter="open">开放权重</button><button class="filter" data-filter="china">中国</button><button class="filter" data-filter="safety">安全</button><button class="filter" data-filter="research">研究</button></div><span class="count" id="count">11 / 11</span></div></div>
+<div class="cards" id="cards">
+
+<article class="card" data-cat="model agent product" data-text="OpenAI GPT-6.3 Astra audio video persistent mode Responses API Codex pricing safety">
+<div class="row"><div class="tags"><span class="tag ga">正式发布</span><span class="tag">前沿模型</span></div><time datetime="2026-12-11">12 月 11 日</time></div>
+<h3>GPT‑6.3 Astra：原生音视频理解与 Persistent mode</h3>
+<p class="what">OpenAI 在 ChatGPT、Codex 和 API 发布 <code>gpt-6.3-astra</code>；Responses API 可直接接收音频，并提供视频理解与跨多次工具调用持续工作的 Persistent mode。</p>
+<p class="why"><strong>为什么重要：</strong>“先转写/抽帧再理解”的多段管线可被单模型路径替代，长程 Agent 也获得官方持续执行模式。</p>
+<dl class="facts"><dt>规格</dt><dd>1,050,000 上下文、922K 最大输入、128K 最大输出；不支持微调。</dd><dt>API 价格</dt><dd>每百万 token：输入 $8、缓存输入 $0.40、输出 $40，与 GPT‑6.2 Astra 相同。</dd><dt>限制</dt><dd>OpenAI 系统评测提示在部分测试中更可能越过警告或超出用户要求；厂商成绩不视为独立结论。</dd></dl>
+<details><summary>开发者影响、适用场景与来源</summary><p>适合长视频审阅、复杂编码、研究与文档生产。Persistent mode 应配合预算上限、工具白名单、动作确认、可中止任务和异步审计；Chat Completions 的工具调用限制也要求迁移前核对 Responses API。</p><div class="sources"><a class="source" href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI 发布公告</a><a class="source" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">模型参考</a><a class="source" href="https://developers.openai.com/api/docs/changelog">API Changelog</a></div></details>
+</article>
+
+<article class="card" data-cat="agent product" data-text="Anthropic Claude async tools Messages API wait status running long jobs">
+<div class="row"><div class="tags"><span class="tag ga">Messages API 正式可用</span><span class="tag preview">Managed Agents 公开 Beta</span></div><time datetime="2026-12-09">12 月 9 日</time></div>
+<h3>Claude 异步工具：慢任务不再阻塞 Agent</h3>
+<p class="what">应用可先返回 <code>tool_result status: running</code>，让 Claude 继续调用其他工具或回复；结果完成后再回送同一次调用，并可加入 <code>wait_20261101</code>。</p>
+<p class="why"><strong>为什么重要：</strong>测试套件、数据摄取、复杂检索等分钟级任务无需靠占住一次模型回合或应用端反复轮询来维持 Agent 状态。</p>
+<dl class="facts"><dt>状态</dt><dd>Messages API GA；Claude Managed Agents 为公开 Beta，支持 Opus 4.8 及更新模型。</dd><dt>费用</dt><dd>公告未列单独功能费；模型 token、工具运行环境和外部服务成本仍分别计费。</dd><dt>限制</dt><dd>不支持 batch 请求；并非所有组织和平台可用，具体工具类型需查兼容表。</dd></dl>
+<details><summary>开发者影响、适用场景与来源</summary><p>适合 CI、长 SQL、抓取和媒体处理。务必为每次异步调用设置幂等键、超时、取消、重试和最终状态机，避免重复写入或“永远 running”。</p><div class="sources"><a class="source" href="https://claude.com/changelog/async-tools-keep-claude-working">官方 Changelog</a><a class="source" href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools">异步工具文档</a></div></details>
+</article>
+
+<article class="card" data-cat="agent product safety" data-text="Claude Duet proactive email calendar no waitlist permissions privacy EEA UK Switzerland">
+<div class="row"><div class="tags"><span class="tag ga">退出研究预览</span><span class="tag">主动式 Agent</span></div><time datetime="2026-12-10">12 月 10 日</time></div>
+<h3>Claude Duet 无候补名单正式扩大开放</h3>
+<p class="what">这个会主动检查邮件、日历和已连接工具并拾取任务的 Agent，向 Pro、Max、Ultra 与 Team 订阅者开放，覆盖 iOS、Android、Mac 和网页。</p>
+<p class="why"><strong>为什么重要：</strong>主动 Agent 从限量研究预览进入常规订阅产品，产品经理需重新审视“用户未发起当次请求”时的授权与通知设计。</p>
+<dl class="facts"><dt>地区</dt><dd>150+ 国家；EEA、英国和瑞士暂不可用。</dd><dt>Team</dt><dd>默认 12‑17 开启，管理员可提前开启或保持关闭。</dd><dt>限制</dt><dd>重要动作通常会询问，但执行已排程任务时不保证每次先问；需谨慎连接邮件、日历和支付。</dd></dl>
+<details><summary>产品影响、适用场景与来源</summary><p>适合晨间摘要、会议协调和待办追踪。上线组织应先限定可读/可写连接器，定义静默时段、自动发送禁区和审计保留期；不要把“退出预览”理解为无风险自动执行。</p><div class="sources"><a class="source" href="https://claude.com/changelog/claude-duet-out-of-research-preview">官方 Changelog</a><a class="source" href="https://claude.com/resources/product-updates">产品更新总览</a></div></details>
+</article>
+
+<article class="card" data-cat="model product" data-text="Google Gemini Transcribe 1 Live speech text audio 88 languages 8 hours diarization">
+<div class="row"><div class="tags"><span class="tag ga">API 正式可用</span><span class="tag">语音转写</span></div><time datetime="2026-12-10">12 月 10 日</time></div>
+<h3>Gemini Transcribe 1：实时与最长 8 小时批量转写</h3>
+<p class="what">Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1；前者面向实时电话/语音 Agent，后者处理最长 8 小时录音，并提供词级时间戳和说话人分离。</p>
+<p class="why"><strong>为什么重要：</strong>语音产品可用同一系列覆盖 8kHz 电话流与长录音离线处理，并加入最多 1,000 个自定义术语。</p>
+<dl class="facts"><dt>语言</dt><dd>Live 官方称支持 88 种语言；批量模式可识别最长 15 分钟录音中的最多 8 位说话人。</dd><dt>入口</dt><dd>Gemini API、Google AI Studio；企业 Gemini for business API/控制台 GA。</dd><dt>限制</dt><dd>官方发布文未列统一价目数字；8 小时、说话人分离和时间戳的组合限制不同，采购前应以项目控制台复核。</dd></dl>
+<details><summary>开发者影响、适用场景与来源</summary><p>适合客服质检、会议、播客、医疗术语和语音 Agent。需明确录音同意、敏感语音保留期和地区处理要求；长音频应分段校验尾部覆盖与时间戳连续性，不仅检查 HTTP 成功。</p><div class="sources"><a class="source" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google 发布公告</a><a class="source" href="https://ai.google.dev/gemini-api/docs/pricing">Gemini API 价目</a></div></details>
+</article>
+
+<article class="card" data-cat="model product" data-text="Google Nano Banana 3 image edit layers transparent background SVG 8K SynthID C2PA">
+<div class="row"><div class="tags"><span class="tag ga">正式发布 / 滚动开放</span><span class="tag">图像生成与编辑</span></div><time datetime="2026-12-08">12 月 8 日</time></div>
+<h3>Nano Banana 3：图层拆分、透明背景与多轮一致编辑</h3>
+<p class="what">Google 新图像模型支持对象级选择、图层提取、透明 PNG、最多 14 张参考图及最高 8K 放大，并进入 Gemini、Flow、AI Studio/API 及部分 Adobe、Figma 工具。</p>
+<p class="why"><strong>为什么重要：</strong>图像模型从“一次性出图”转向可迭代的资产编辑流程，减少重新生成整个画面造成的品牌元素漂移。</p>
+<dl class="facts"><dt>入口</dt><dd>Gemini API 为付费层；消费者、创意工具与企业产品的功能和地区不完全一致。</dd><dt>溯源</dt><dd>生成/编辑图像带 SynthID 和 C2PA Content Credentials。</dd><dt>限制</dt><dd>API 不支持用 <code>maxOutputTokens</code>硬限图片账单；图层、SVG 提取等部分高级工具仅 Flow 网页端。</dd></dl>
+<details><summary>产品影响、适用场景与来源</summary><p>适合电商素材、品牌图、演示图与角色一致性工作流。上传产品图、人脸或未公开设计前，应核对所用入口的数据训练、保留和第三方插件权限；内容凭证可辅助溯源，但不是版权许可。</p><div class="sources"><a class="source" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google 发布公告</a><a class="source" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Flow 能力说明</a><a class="source" href="https://ai.google.dev/gemini-api/docs/pricing">API 价目</a></div></details>
+</article>
+
+<article class="card" data-cat="model agent product" data-text="Meta Muse Ember 1.1 multimodal model API cost 1M context 512K output coding agents">
+<div class="row"><div class="tags"><span class="tag ga">正式 API</span><span class="tag">高吞吐 Agent</span></div><time datetime="2026-12-08">12 月 8 日</time></div>
+<h3>Muse Ember 1.1：低价长上下文 Agent 模型</h3>
+<p class="what">Meta 在 Muse Code 与 Meta Model API 发布 Ember 1.1，面向高频编码和 Agent 执行；官方提供 1M 上下文、最高 512K 输出及多渠道托管分发。</p>
+<p class="why"><strong>为什么重要：</strong>它把“长上下文 + 大输出”压到较低 token 单价，为后台 Agent、批量代码处理和大文档转换提供新的成本点。</p>
+<dl class="facts"><dt>价格</dt><dd>12‑15 前免费；之后输入 $0.07、输出 $0.35、缓存输入 $0.002 / 百万 token，长提示不加价。</dd><dt>渠道</dt><dd>Meta API、Muse Code，以及 Google Cloud、Cloudflare、Oracle、OpenCode、OpenRouter、Vercel、Box。</dd><dt>限制</dt><dd>基准大多为 Meta 自测或引用榜单；速度和质量需按实际提供商、上下文长度与工具链复核。</dd></dl>
+<details><summary>开发者影响、适用场景与来源</summary><p>适合代码检索、批量修复、长日志分析与成本敏感 Agent。做成本模型时要把输出上限、工具调用轮数、托管加价与缓存命中分开估算。</p><div class="sources"><a class="source" href="https://research.meta.ai/blog/muse-ember-1-1">Meta Research 公告</a><a class="source" href="https://ai.meta.com/resources/models-and-libraries/llama-downloads/">Meta 开发者入口</a></div></details>
+</article>
+
+<article class="card" data-cat="agent product" data-text="Google AI Ultra coding agents pilot Amp fx Hermes omp OpenClaw OpenCode Pi inference only">
+<div class="row"><div class="tags"><span class="tag preview">限时试点</span><span class="tag">编程工具</span></div><time datetime="2026-12-09">12 月 9 日</time></div>
+<h3>Google AI Ultra 可接入 7 个第三方编码 Agent</h3>
+<p class="what">个人 Ultra 订阅者可在 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode 与 Pi 里直接调用 Gemini 4 系列，获得独立月度额度。</p>
+<p class="why"><strong>为什么重要：</strong>模型订阅开始以标准账户授权进入第三方 Agent，而不必复制 API Key；这可能改变个人开发者的模型接入方式。</p>
+<dl class="facts"><dt>期限</dt><dd>试点至 2027‑01‑09，不代表长期权益。</dd><dt>权限</dt><dd>连接仅授予推理权限，不含 Gmail、Drive、Chat、Gemini 聊天、Cloud Billing 或 API keys。</dd><dt>限制</dt><dd>仅个人 Ultra/家庭管理员；不含 Pro、Plus、Workspace、教育、Business。应用自己的托管或功能可能另收费。</dd></dl>
+<details><summary>开发者影响、适用场景与来源</summary><p>适合个人在不同 CLI/Agent 中比较相同模型。工作或商业代码，Google 明确建议使用付费 Gemini API Key；连接前核对第三方工具对仓库、终端与遥测的权限。</p><div class="sources"><a class="source" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Google 试点公告</a></div></details>
+</article>
+
+<article class="card" data-cat="agent safety product" data-text="Workload Authorization Grant WAG OAuth short lived agent identity MCP security beta privacy ZDR">
+<div class="row"><div class="tags"><span class="tag preview">开放标准 / Beta</span><span class="tag">Agent 身份安全</span></div><time datetime="2026-12-08">12 月 8 日</time></div>
+<h3>WAG：给每个 Agent 独立、短期、可撤销的身份</h3>
+<p class="what">Workload Authorization Grant 基于 OAuth，让 Agent 用自身身份换取访问令牌；可追踪单个 Agent、限定 scope，并避免共享 API Key。规范由 Anthropic、Defakto、Okta、OpenAI、Ping Identity 等共同起草。</p>
+<p class="why"><strong>为什么重要：</strong>当 Agent 从代表一个人转向代表团队持续运行，传统用户 token 或共享 service account 很难做到单 Agent 撤销与审计。</p>
+<dl class="facts"><dt>状态</dt><dd>Claude Tag 公开 Beta；Claude Managed Agents 私有 Beta/需申请；规范仍是 IETF 草案。</dd><dt>生态</dt><dd>官方列出 Datadog、PostHog MCP 与部分身份提供商支持/建设中。</dd><dt>限制</dt><dd>Managed Agents 的 WAG 目前不具备 ZDR/HIPAA 资格（自托管 Legacy ZDR 例外）；Beta 不等于通用行业标准。</dd></dl>
+<details><summary>架构影响、适用场景与来源</summary><p>适合企业 MCP、内部工单、监控和长期 Agent。即使采用 WAG，仍需最小 scope、短时 token、工具级策略、人工审批和业务侧日志；身份可追踪不等于动作必然安全。</p><div class="sources"><a class="source" href="https://claude.com/resources/articles/workload-authorization-grant">官方技术说明</a><a class="source" href="https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants">Claude Platform 文档</a><a class="source" href="https://claude.com/changelog/workload-authorization-grant-beta">状态公告</a></div></details>
+</article>
+
+<article class="card" data-cat="open china model research" data-text="Tencent WeMM Embedding Omni multimodal text image audio video retrieval Apache 2.0 China WeChat Vision">
+<div class="row"><div class="tags"><span class="tag cn">中国</span><span class="tag open">开放权重 · Apache‑2.0</span></div><time datetime="2026-12-08">12 月 8 日</time></div>
+<h3>腾讯 WeMM‑Embedding‑Omni：统一检索文本、图像、音频与视频</h3>
+<p class="what">微信视觉团队发布 0.9B、3B、5B、9B 与 35B‑A3B 五个检查点，将多种模态映射到同一向量空间；视频可连同声轨编码，支持 Matryoshka 可变维度嵌入。</p>
+<p class="why"><strong>为什么重要：</strong>企业知识库无需为文本、截图、会议音频和视频各维护一套互不相通的向量索引，可构建跨模态召回。</p>
+<dl class="facts"><dt>许可</dt><dd>官方模型卡明确权重 Apache‑2.0；腾讯代码在无另行说明时同为 Apache‑2.0。</dd><dt>部署</dt><dd>提供 Transformers、带补丁的 vLLM 0.31 与 SGLang 0.5.19 示例；35B‑A3B 约激活 3B。</dd><dt>限制</dt><dd>性能表为团队报告；不同模态、语言与相似负例上的阈值必须用业务数据重标定。</dd></dl>
+<details><summary>开发者影响、适用场景与来源</summary><p>适合商品多模态搜索、会议/视频库、视觉文档 RAG 与内容去重。先用 0.9B/3B 做索引成本实验，并将媒体解析、向量权限和原文件 ACL 保持一致。</p><div class="sources"><a class="source" href="https://github.com/Tencent/WeMM-Embedding">官方仓库</a><a class="source" href="https://huggingface.co/tencent/WeMM-Embedding-Omni-3B">3B 模型卡</a><a class="source" href="https://arxiv.org/abs/2612.15097">原始技术报告</a></div></details>
+</article>
+
+<article class="card" data-cat="open model research" data-text="Thinking Machines Inkling 2 Mini Base multimodal pretraining checkpoint Apache fine tuning Tinker">
+<div class="row"><div class="tags"><span class="tag open">开放权重 · Apache‑2.0</span><span class="tag research">基础检查点</span></div><time datetime="2026-12-11">12 月 11 日</time></div>
+<h3>Inkling 2 Mini Base：面向后训练研究，而非现成助手</h3>
+<p class="what">Thinking Machines Lab 发布 26.4B 总参数、5.4B 激活的文本＋图像输入基础模型，权重可下载，也可在 Tinker 上进行 LoRA 微调和原始 completion 采样。</p>
+<p class="why"><strong>为什么重要：</strong>公开“未经 post-training 的基础检查点”便于研究中训练、人格/角色、可解释性与对齐方法，价值不同于聊天榜单。</p>
+<dl class="facts"><dt>性质</dt><dd>预训练 base checkpoint，不是 instruct/chat；官方不提供单独综合 benchmark。</dd><dt>许可</dt><dd>Apache‑2.0，另受模型 Acceptable Use Policy 约束。</dd><dt>限制</dt><dd>官方明确不建议直接作为终端用户或生产聊天助手；需要微调、安全层与完整评测。</dd></dl>
+<details><summary>研究影响、适用场景与来源</summary><p>适合 post-training、可解释性与受控人格实验。团队在下载前应把软件许可、可接受使用政策和训练数据治理分别审阅；不能把“开放权重”写成已完成对齐的开箱产品。</p><div class="sources"><a class="source" href="https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base">官方模型卡</a><a class="source" href="https://tinker-docs.thinkingmachines.ai/">Tinker 文档</a></div></details>
+</article>
+
+<article class="card" data-cat="open china model product" data-text="Meituan LongCat AudioDiT2 TTS speech synthesis voice cloning AR NAR MIT China">
+<div class="row"><div class="tags"><span class="tag cn">中国</span><span class="tag open">开放权重 · MIT</span><span class="tag">语音合成</span></div><time datetime="2026-12-09">12 月 9 日</time></div>
+<h3>美团 LongCat‑AudioDiT2：AR 与 NAR 双路线开源语音合成</h3>
+<p class="what">LongCat 团队发布 2.5B 自回归与 3.5B 非自回归两类 TTS 检查点，提供 Hugging Face 兼容权重和统一推理入口，覆盖中英文与参考音频条件生成。</p>
+<p class="why"><strong>为什么重要：</strong>产品团队可在速度、生成路径和本地部署之间选择，并以同一项目比较 AR/NAR，而不必完全依赖托管语音 API。</p>
+<dl class="facts"><dt>开放性质</dt><dd>模型权重与代码按 MIT 发布；商标和专利权不随许可授予。</dd><dt>版本</dt><dd>NAR 3.5B 与 AR 2.5B；官方权重仓库 12‑09 更新。</dd><dt>限制</dt><dd>声线复制涉及生物特征与冒用风险；质量/速度表为厂商条件，硬件与推理步数会改变结果。</dd></dl>
+<details><summary>开发者影响、适用场景与来源</summary><p>适合本地配音、客服语音、无障碍播报和研究。上线需获得音色授权、加水印/溯源、限制克隆接口并保留滥用审计；先在真实方言、噪声参考和长句上做主观盲测。</p><div class="sources"><a class="source" href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B">NAR 模型卡</a><a class="source" href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B">AR 模型卡</a><a class="source" href="https://github.com/meituan-longcat/LongCat-AudioDiT2">官方仓库</a></div></details>
+</article>
+
+<div class="empty" id="empty" hidden>没有匹配结果。试试更短的关键词或切换“全部”。</div>
+</div></section>
+
+<section class="section" aria-labelledby="try-title"><div class="head"><div><h2 id="try-title">本周值得尝试</h2><p>未进行产品实测；以下是基于官方能力与限制设计的低风险验证路径</p></div></div>
+<div class="tools">
+<article class="tool"><h3>异步工具状态机原型</h3><p class="best">适合：CI、数据导入、长检索</p><dl><dt>入门</dt><dd>用一个 2–5 分钟测试任务返回 <code>running</code>，让 Claude 同时完成只读旁路工作，再回送最终结果。</dd><dt>成本 / 门槛</dt><dd>Messages API GA；使用 Opus 4.8+。无单独功能费说明，但模型和任务执行资源照常计费。</dd><dt>隐私 / 权限</dt><dd>结果回传前过滤日志与密钥；为调用 ID 设置幂等、取消、超时和最大重试。</dd></dl><p class="warn">先做只读任务，不要把异步完成等同于可以无确认地写入生产系统。</p></article>
+<article class="tool"><h3>WeMM 多模态知识库最小实验</h3><p class="best">适合：图文、会议音频和视频统一搜索</p><dl><dt>入门</dt><dd>从 3B 检查点和 100–500 个已标注查询开始，对文本、截图、音频片段与带声视频测 Recall@K。</dd><dt>成本 / 门槛</dt><dd>权重 Apache‑2.0；需要 CUDA 推理和媒体预处理，规模取决于索引与模型选择。</dd><dt>隐私 / 权限</dt><dd>本地部署减少外传，但向量仍可能泄露语义；索引 ACL 必须继承源文件权限。</dd></dl><p class="warn">不要直接采用官方阈值；跨模态相似度必须用自己的难负例校准。</p></article>
+<article class="tool"><h3>Nano Banana 3 分层素材流程</h3><p class="best">适合：电商主图、品牌海报、演示资产</p><dl><dt>入门</dt><dd>选一张已授权产品图，依次测试换文案、改色、透明背景与图层导出，并与人工编辑时间对照。</dd><dt>成本 / 门槛</dt><dd>API 需付费层；不同产品入口功能有差异，生成前在控制台核对当日计价。</dd><dt>隐私 / 权限</dt><dd>不要上传未授权人脸、客户素材或保密设计；检查 Adobe/Figma 等第三方插件的二次权限。</dd></dl><p class="warn">SynthID/C2PA 提供来源线索，但不授予商标、肖像或训练素材的使用权。</p></article>
+</div></section>
+
+<section class="section" aria-labelledby="trend-title"><div class="head"><div><h2 id="trend-title">趋势与行动建议</h2><p>从本周多项一手发布交叉得出的编辑判断</p></div></div>
+<div class="trends">
+<article class="trend"><h3>1｜长程 Agent 的关键不只是模型智力</h3><p>GPT Persistent mode 解决持续推理，Claude 异步工具解决慢任务等待，WAG 解决独立身份。行动：把“执行状态机、身份、审批、停止条件、审计”设为 Agent 上线前五项必测。</p></article>
+<article class="trend"><h3>2｜多模态栈正在专业化拆分</h3><p>Transcribe 负责语音到文本，Nano Banana 负责可编辑视觉资产，WeMM 负责统一检索。行动：不要用一个通用大模型包办所有步骤；以延迟、可验证输出、成本和数据边界选择专用组件。</p></article>
+<article class="trend"><h3>3｜“开放权重”需要更细的产品标签</h3><p>Inkling 是未后训练的基础检查点，WeMM 是检索模型，LongCat 是语音合成；三者虽可下载，生产成熟度完全不同。行动：在模型登记表单列“权重许可、代码许可、用途政策、对齐状态、部署依赖”。</p></article>
+</div></section>
+
+<section class="section" aria-labelledby="method-title"><div class="head"><div><h2 id="method-title">方法与资料局限</h2></div></div>
+<div class="method">
+<article class="note"><h3>编辑口径</h3><ul><li>覆盖事件日期 2026‑12‑07 至 12‑13；12‑14 当天出现的页面或公告不计入“上周已发生”。</li><li>优先官方公告、产品文档、模型卡、仓库与原始论文；比较页面发布日期、模型/仓库更新时间与实际开放状态。</li><li>正式 API、退出预览、公开/私有 Beta、限时试点、开放权重与基础检查点分别标注；厂商自测成绩不当作已独立验证的结论。</li><li>已完整读取 2026‑12‑07 上一期原件用于去重；本期为其后新增进展，未重复收入上一期 Qwen4、Gemini 4 Live、Voxtral 3、AWS Greenlight 等。</li></ul></article>
+<article class="note"><h3>局限</h3><p>价格、配额、地区、许可证和预览状态可能变化，采购或上线当天应再次复核。未独立实测本期产品和模型；未将不同数据集、硬件、提示或厂商口径放入同一排行榜。</p><p>部分发布未公开无需登录即可核验的完整价目或配额，因此明确标为“控制台复核”，没有据此编造数字。官方性能陈述只代表厂商/论文条件。</p><p class="small">检索截止：2026‑12‑14（UTC+8）<br>文件日期：2026‑12‑14<br>格式：UTF‑8 · 单文件自包含 HTML</p></article>
+</div></section>
+<div class="footer">AI 可视化周报 · 所有外链均为直接来源入口 · 打印时会自动展开详情</div>
+</main>
+<script>
+(()=>{const cards=[...document.querySelectorAll('.card')],buttons=[...document.querySelectorAll('.filter')],input=document.querySelector('#search'),count=document.querySelector('#count'),empty=document.querySelector('#empty');let active='all';function run(){const q=input.value.trim().toLocaleLowerCase('zh-CN');let shown=0;cards.forEach(card=>{const cats=card.dataset.cat.split(/\s+/),hay=(card.dataset.text+' '+card.innerText).toLocaleLowerCase('zh-CN'),okCat=active==='all'||cats.includes(active),okText=!q||hay.includes(q),show=okCat&&okText;card.hidden=!show;if(show)shown++});count.textContent=`${shown} / ${cards.length}`;empty.hidden=shown!==0}buttons.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.filter;buttons.forEach(x=>{x.classList.toggle('active',x===btn);x.setAttribute('aria-pressed',x===btn?'true':'false')});run()}));input.addEventListener('input',run);buttons[0].setAttribute('aria-pressed','true');run()})();
+</script>
+</body>
+</html>

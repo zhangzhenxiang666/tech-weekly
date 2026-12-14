@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "column": "rust",
+  "date": "2026-12-14",
+  "title": "Rust 热点周报｜2026-12-14",
+  "summary": "原文收录 serde_json、p521 和 AWS Smithy 等安全更新，以及 Tokio 1.54.2／1.53.4 维护版。",
+  "coverage": "2026-12-07 至 2026-12-13（北京时间）；期刊日期 2026-12-14。",
+  "provenance": "原始对话交付与文件库原件的日期、文件名、大小及 SHA-256 一致；按字节保留原件。原文检索截至 2026-12-14 08:39（北京时间）。来源摘自原文；同步未重新逐条核验新闻事实，导览不替代原报告。",
+  "original": {
+    "path": "rust-weekly-2026-12-14.html",
+    "sha256": "14f2d545d4c30b70eabbe4ae42d43ef445dc8640dc22d731b9200ab273d7cdb2"
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "RustSec 0649",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0649.html"
+    },
+    {
+      "id": "source-2",
+      "title": "0650",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0650.html"
+    },
+    {
+      "id": "source-3",
+      "title": "0659",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0659.html"
+    },
+    {
+      "id": "source-4",
+      "title": "查看 RUSTSEC-2026-0662 原文 →",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0662.html"
+    },
+    {
+      "id": "source-5",
+      "title": "查看 RUSTSEC-2026-0661 原文 →",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0661.html"
+    },
+    {
+      "id": "source-6",
+      "title": "查看 RUSTSEC-2026-0664 原文 →",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0664.html"
+    },
+    {
+      "id": "source-7",
+      "title": "Tokio 1.54.2 发布说明 →",
+      "url": "https://github.com/tokio-rs/tokio/releases/tag/tokio-1.54.2"
+    },
+    {
+      "id": "source-8",
+      "title": "路径遍历公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0665.html"
+    },
+    {
+      "id": "source-9",
+      "title": "换行 DoS 公告",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0666.html"
+    },
+    {
+      "id": "source-10",
+      "title": "查看 RUSTSEC-2026-0660 原文 →",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0660.html"
+    },
+    {
+      "id": "source-11",
+      "title": "rust-analyzer 发布说明 →",
+      "url": "https://github.com/rust-lang/rust-analyzer/releases/tag/2026-12-07"
+    },
+    {
+      "id": "source-12",
+      "title": "Inside Rust 原文 →",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/"
+    },
+    {
+      "id": "source-13",
+      "title": "Rust 官方发布索引（用于核对本周无稳定版）",
+      "url": "https://blog.rust-lang.org/releases/"
+    }
+  ]
+}
